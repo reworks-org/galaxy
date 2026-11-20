@@ -13,6 +13,8 @@ namespace galaxy
 	{
 		Lua::inject_core();
 		Lua::inject_entity();
+		Lua::inject_entt();
+		Lua::inject_flags();
 		Lua::inject_fs();
 		Lua::inject_glm();
 		Lua::inject_input();
@@ -25,7 +27,6 @@ namespace galaxy
 		Lua::inject_time();
 		Lua::inject_utils();
 
-		// Lua::inject_entt();
 		// Lua::inject_events();
 		// Lua::inject_graphics();
 

@@ -43,6 +43,16 @@ namespace galaxy
 		static void inject_entity() noexcept;
 
 		///
+		/// Injects EnTT into Lua.
+		///
+		static void inject_entt() noexcept;
+
+		///
+		/// Injects galaxy flag components into Lua.
+		///
+		static void inject_flags() noexcept;
+
+		///
 		/// Injects VFS support into Lua.
 		///
 		static void inject_fs() noexcept;
@@ -100,10 +110,7 @@ namespace galaxy
 } // namespace galaxy
 
 /*
-		///
-		/// Injects EnTT into Lua.
-		///
-		static void inject_entt() noexcept;
+
 
 		///
 		/// Inject galaxy event data objects into Lua.
@@ -139,10 +146,7 @@ namespace galaxy
 		///
 		void inject_components();
 
-		///
-		/// Injects galaxy flag components into Lua.
-		///
-		void inject_flags();
+
 
 		///
 		/// Injects mapping into Lua.
