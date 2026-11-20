@@ -39,6 +39,10 @@ namespace galaxy
 		ui::imgui_handle_events(events);
 	}
 
+	void Editor::update()
+	{
+	}
+
 	void Editor::render()
 	{
 		if (m_show)

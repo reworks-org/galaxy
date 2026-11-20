@@ -40,6 +40,11 @@ namespace galaxy
 		void handle_events(const SDL_Event& events) noexcept;
 
 		///
+		/// Process events and updates.
+		///
+		void update();
+
+		///
 		/// Render the editor to the screen.
 		///
 		void render();

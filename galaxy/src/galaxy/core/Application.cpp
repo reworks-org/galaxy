@@ -246,7 +246,14 @@ namespace galaxy
 					}
 				}
 
-				scenes.update();
+				if (!Settings::enable_editor())
+				{
+					scenes.update();
+				}
+				else
+				{
+					m_editor->update();
+				}
 
 				updates++;
 			}
