@@ -1,9 +1,9 @@
 <map id="galaxy::mem_free" name="galaxy::mem_free">
-<area shape="rect" id="Node000001" title=" " alt="" coords="417,29,557,55"/>
-<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="522,19,512,11,487,8,466,10,455,15,453,20,459,28,455,31,448,21,451,11,465,5,487,3,514,6,526,15"/>
-<area shape="rect" id="Node000002" href="$d3/dd9/namespacegalaxy_1_1ui.html#a7a505b402c3fa66636913d46d6aa954c" title="Initialize ImGui context with galaxy." alt="" coords="211,29,369,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="403,45,370,45,370,39,403,39"/>
-<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="325,19,315,11,290,8,269,10,258,15,256,20,262,28,257,31,251,21,254,11,268,5,290,3,317,6,328,15"/>
-<area shape="rect" id="Node000003" href="$de/dfe/classgalaxy_1_1Editor.html#a07a82afb1c6b43fdf3aa79ebceaa6c8e" title="Constructor." alt="" coords="5,29,163,55"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="197,45,163,45,163,39,197,39"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="415,29,554,57"/>
+<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="517,14,506,10,485,8,464,10,453,15,451,20,455,30,451,28,445,20,450,11,463,5,485,3,508,5,522,15"/>
+<area shape="rect" id="Node000002" href="$d3/dd9/namespacegalaxy_1_1ui.html#a7a505b402c3fa66636913d46d6aa954c" title="Initialize ImGui context with galaxy." alt="" coords="210,29,367,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="397,43,368,46,367,41,402,43"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="320,14,310,10,288,8,268,10,257,15,254,20,259,30,254,28,249,20,253,11,267,5,288,3,312,5,326,14"/>
+<area shape="rect" id="Node000003" href="$de/dfe/classgalaxy_1_1Editor.html#a07a82afb1c6b43fdf3aa79ebceaa6c8e" title="Constructor." alt="" coords="5,29,162,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="192,43,162,46,162,41,197,43"/>
 </map>

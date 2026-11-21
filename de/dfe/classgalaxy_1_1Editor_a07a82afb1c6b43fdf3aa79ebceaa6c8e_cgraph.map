@@ -1,15 +1,15 @@
 <map id="galaxy::Editor::Editor" name="galaxy::Editor::Editor">
-<area shape="rect" id="Node000001" title="Constructor." alt="" coords="5,118,163,143"/>
-<area shape="rect" id="Node000002" href="$d3/dd9/namespacegalaxy_1_1ui.html#a7a505b402c3fa66636913d46d6aa954c" title="Initialize ImGui context with galaxy." alt="" coords="211,118,369,143"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,128,197,128,197,133,163,133"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="256,120,249,110,253,100,267,94,290,91,319,95,330,104,327,108,316,100,290,97,268,99,257,103,254,109,260,116"/>
-<area shape="rect" id="Node000003" href="$d3/dd9/namespacegalaxy_1_1ui.html#a360d6f51e58ece51ec153edb4fc58c0d" title="Set imgui theme." alt="" coords="417,29,575,69"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="322,115,431,72,433,77,324,120"/>
-<area shape="rect" id="Node000004" href="$d0/d46/namespacegalaxy.html#ac79729a7cd11384b6477920808b1a4a3" title=" " alt="" coords="423,118,569,143"/>
-<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="369,128,409,128,409,133,369,133"/>
-<area shape="rect" id="Node000005" href="$d0/d46/namespacegalaxy.html#a88b00e4db87ec3991645c71cec85da56" title=" " alt="" coords="426,191,566,217"/>
-<area shape="poly" id="edge7_Node000002_Node000005" title=" " alt="" coords="328,141,447,184,446,189,326,146"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="457,30,455,20,461,11,475,5,496,3,520,6,533,13,531,18,518,11,496,8,476,10,465,15,460,21,462,28"/>
-<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="462,120,455,110,459,100,473,94,496,91,525,95,536,104,533,108,522,100,496,97,474,99,463,103,460,109,466,116"/>
-<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="462,193,455,183,459,173,473,167,496,165,525,168,536,177,533,182,522,173,496,170,474,172,463,177,460,182,466,190"/>
+<area shape="rect" id="Node000001" title="Constructor." alt="" coords="5,122,162,150"/>
+<area shape="rect" id="Node000002" href="$d3/dd9/namespacegalaxy_1_1ui.html#a7a505b402c3fa66636913d46d6aa954c" title="Initialize ImGui context with galaxy." alt="" coords="210,122,367,150"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,133,197,135,192,136,162,138"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="253,121,247,113,252,103,266,97,288,95,313,98,327,107,322,106,311,103,288,100,267,102,256,107,253,113,258,122"/>
+<area shape="rect" id="Node000003" href="$d3/dd9/namespacegalaxy_1_1ui.html#a360d6f51e58ece51ec153edb4fc58c0d" title="Set imgui theme." alt="" coords="415,29,571,74"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="323,119,420,81,425,79,325,124"/>
+<area shape="rect" id="Node000004" href="$d0/d46/namespacegalaxy.html#ac79729a7cd11384b6477920808b1a4a3" title=" " alt="" coords="421,122,565,150"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="367,133,408,135,403,136,368,138"/>
+<area shape="rect" id="Node000005" href="$d0/d46/namespacegalaxy.html#a88b00e4db87ec3991645c71cec85da56" title=" " alt="" coords="424,198,563,226"/>
+<area shape="poly" id="edge7_Node000002_Node000005" title=" " alt="" coords="329,148,442,192,437,192,328,153"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="454,28,453,19,459,10,473,5,493,3,515,5,530,14,524,14,514,10,493,8,474,10,462,15,458,21,459,30"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="458,120,452,113,457,103,471,97,493,95,517,98,532,107,527,106,516,103,493,100,472,102,460,107,457,113,463,122"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="458,196,452,189,457,179,471,173,493,171,517,174,532,183,527,182,516,179,493,176,472,178,460,183,457,189,463,198"/>
 </map>

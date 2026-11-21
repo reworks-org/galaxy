@@ -1,9 +1,9 @@
 <map id="galaxy/src/galaxy/ui/ImGuiHelpers.hpp" name="galaxy/src/galaxy/ui/ImGuiHelpers.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="96,5,249,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,92,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,48,80,88,77,84,141,43"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="117,93,229,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="175,46,175,79,170,79,170,46"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="253,93,399,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="211,43,293,85,290,89,208,48"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="95,5,247,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,92,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,50,82,91,80,87,136,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="116,98,227,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="173,48,174,84,169,81,169,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="251,98,398,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="213,48,289,90,284,91,211,53"/>
 </map>

@@ -1,5 +1,5 @@
 <map id="galaxy::MouseWheel" name="galaxy::MouseWheel">
-<area shape="rect" id="Node000001" title="Contains mouse wheel movement data." alt="" coords="5,259,155,444"/>
-<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="27,5,133,211"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,224,83,258,77,258,77,224"/>
+<area shape="rect" id="Node000001" title="Contains mouse wheel movement data." alt="" coords="5,282,151,488"/>
+<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="26,5,130,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,246,81,282,76,282,78,252"/>
 </map>

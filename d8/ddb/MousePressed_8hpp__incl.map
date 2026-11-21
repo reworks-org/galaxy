@@ -1,9 +1,9 @@
 <map id="galaxy/src/galaxy/events/MousePressed.hpp" name="galaxy/src/galaxy/events/MousePressed.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="117,5,303,45"/>
-<area shape="rect" id="Node000002" href="$df/d7d/Event_8hpp.html" title=" " alt="" coords="5,93,188,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,48,126,87,123,83,181,43"/>
-<area shape="rect" id="Node000003" href="$d6/d34/MouseButton_8hpp.html" title=" " alt="" coords="213,93,434,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="239,43,297,83,294,87,236,48"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="250,167,397,192"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="326,119,326,153,321,153,321,119"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="116,5,301,50"/>
+<area shape="rect" id="Node000002" href="$df/d7d/Event_8hpp.html" title=" " alt="" coords="5,98,188,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,52,128,91,125,86,181,49"/>
+<area shape="rect" id="Node000003" href="$d6/d34/MouseButton_8hpp.html" title=" " alt="" coords="212,98,432,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="239,48,294,88,289,89,238,53"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="249,174,395,201"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="324,124,324,160,320,156,320,128"/>
 </map>

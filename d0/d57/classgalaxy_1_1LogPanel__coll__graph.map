@@ -1,21 +1,21 @@
 <map id="galaxy::LogPanel" name="galaxy::LogPanel">
-<area shape="rect" id="Node000001" title="Panel for showing console log messages." alt="" coords="9,1059,150,1224"/>
-<area shape="rect" id="Node000002" href="$d8/d50/classgalaxy_1_1Panel.html" title="Shared data for an imgui panel." alt="" coords="5,763,111,988"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,1001,75,1058,70,1059,65,1002"/>
-<area shape="rect" id="Node000003" href="$d4/dd1/classgalaxy_1_1EditorSink.html" title="Sink to display log messages in overlay editor." alt="" coords="135,803,269,948"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,949,127,1045,122,1043,166,947"/>
-<area shape="rect" id="Node000004" href="$d2/d42/classgalaxy_1_1Sink.html" title="A source for log messages to be recorded to." alt="" coords="101,507,207,692"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="175,705,192,802,187,803,170,706"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="231,559,373,639"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="290,641,236,788,231,786,285,639"/>
-<area shape="rect" id="Node000006" href="$d6/d64/structgalaxy_1_1LogMessage.html" title="Parts of a log message to be passed to sinks." alt="" coords="145,351,291,436"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="238,435,282,543,277,545,233,437"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="179,135,257,200"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="221,200,221,334,215,334,215,200"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="153,5,283,85"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="221,99,221,134,215,134,215,99"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="316,361,437,426"/>
-<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="363,440,319,560,314,558,358,439"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="365,135,388,200"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="379,200,379,344,374,344,374,200"/>
+<area shape="rect" id="Node000001" title="Panel for showing console log messages." alt="" coords="8,1150,148,1334"/>
+<area shape="rect" id="Node000002" href="$d8/d50/classgalaxy_1_1Panel.html" title="Shared data for an imgui panel." alt="" coords="5,826,108,1077"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="68,1089,74,1150,69,1150,67,1094"/>
+<area shape="rect" id="Node000003" href="$d4/dd1/classgalaxy_1_1EditorSink.html" title="Sink to display log messages in overlay editor." alt="" coords="133,870,264,1032"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="166,1030,125,1135,120,1133,164,1034"/>
+<area shape="rect" id="Node000004" href="$d2/d42/classgalaxy_1_1Sink.html" title="A source for log messages to be recorded to." alt="" coords="99,546,202,753"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="169,765,188,871,183,871,168,770"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="226,605,365,694"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="283,691,232,855,227,853,281,696"/>
+<area shape="rect" id="Node000006" href="$d6/d64/structgalaxy_1_1LogMessage.html" title="Parts of a log message to be passed to sinks." alt="" coords="142,379,284,473"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="230,470,276,589,271,589,230,476"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="175,144,251,216"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="213,213,215,362,210,362,213,218"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="149,5,277,95"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="213,107,215,144,210,144,213,112"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="309,390,426,462"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="352,474,312,606,307,604,351,479"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="358,144,377,216"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="368,213,370,373,365,373,367,218"/>
 </map>

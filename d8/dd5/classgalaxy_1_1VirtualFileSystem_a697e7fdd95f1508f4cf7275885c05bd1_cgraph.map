@@ -1,6 +1,6 @@
 <map id="galaxy::VirtualFileSystem::write_raw" name="galaxy::VirtualFileSystem::write_raw">
-<area shape="rect" id="Node000001" title="Raw data writing." alt="" coords="5,29,193,69"/>
-<area shape="rect" id="Node000002" href="$d2/dc7/namespacegalaxy_1_1log.html#ab5128f3f602b3877607f258a52bc0ff4" title="Call a physfs function with error handling and logs a message for you." alt="" coords="241,29,385,69"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,47,227,47,227,52,193,52"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="273,30,271,20,277,10,292,5,313,3,338,6,352,13,349,18,337,11,313,8,293,10,281,15,276,21,278,28"/>
+<area shape="rect" id="Node000001" title="Raw data writing." alt="" coords="5,29,193,74"/>
+<area shape="rect" id="Node000002" href="$d2/dc7/namespacegalaxy_1_1log.html#ab5128f3f602b3877607f258a52bc0ff4" title="Call a physfs function with error handling and logs a message for you." alt="" coords="241,29,384,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,49,228,51,222,52,193,54"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="272,27,270,19,277,10,291,5,312,3,336,5,351,14,346,14,334,10,312,8,293,10,280,15,275,21,276,30"/>
 </map>

@@ -1,5 +1,5 @@
 <map id="galaxy::Cache::size" name="galaxy::Cache::size">
-<area shape="rect" id="Node000001" title="Get amount of resources cached." alt="" coords="216,5,363,31"/>
-<area shape="rect" id="Node000002" href="$d1/d4d/classgalaxy_1_1Cache.html#ad8b1f0b49d0048d258249c0d51e1f473" title="Does the cache have any resources." alt="" coords="5,5,168,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,21,168,21,168,15,202,15"/>
+<area shape="rect" id="Node000001" title="Get amount of resources cached." alt="" coords="216,5,362,33"/>
+<area shape="rect" id="Node000002" href="$d1/d4d/classgalaxy_1_1Cache.html#ad8b1f0b49d0048d258249c0d51e1f473" title="Does the cache have any resources." alt="" coords="5,5,168,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,19,168,22,168,17,203,19"/>
 </map>

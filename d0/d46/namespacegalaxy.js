@@ -3,6 +3,7 @@ var namespacegalaxy =
     [ "async", "d0/d7f/namespacegalaxy_1_1async.html", [
       [ "is_work_done", "d0/d7f/namespacegalaxy_1_1async.html#a93a939037e97468ef4e93924f7ccdb4b", null ]
     ] ],
+    [ "components", "d3/db5/namespacegalaxy_1_1components.html", "d3/db5/namespacegalaxy_1_1components" ],
     [ "fileutils", "d8/d23/namespacegalaxy_1_1fileutils.html", [
       [ "extension", "d8/d23/namespacegalaxy_1_1fileutils.html#a5ac2489b7dc8f1bd9b7c3778fb36705d", null ],
       [ "read", "d8/d23/namespacegalaxy_1_1fileutils.html#adc50ca5dc7f96ff68c2904bed1b68d92", null ],
@@ -11,6 +12,7 @@ var namespacegalaxy =
       [ "write_json", "d8/d23/namespacegalaxy_1_1fileutils.html#a4bb10620b79b49bc7507c58b326e74dd", null ],
       [ "open_url", "d8/d23/namespacegalaxy_1_1fileutils.html#a26c21036c5b5a679c39939d39422df99", null ]
     ] ],
+    [ "flags", "df/d31/namespacegalaxy_1_1flags.html", "df/d31/namespacegalaxy_1_1flags" ],
     [ "input", "dd/d59/namespacegalaxy_1_1input.html", [
       [ "clipboard_set", "dd/d59/namespacegalaxy_1_1input.html#abb705ccb22c5c5ad55ce9e88d0b2d15e", null ],
       [ "clipboard_get", "dd/d59/namespacegalaxy_1_1input.html#a51778ae141b12a9cbd74fe276ea5e258", null ],

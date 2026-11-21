@@ -1,0 +1,13 @@
+<map id="galaxy::flags::DontSerialize::DontSerialize" name="galaxy::flags::DontSerialize::DontSerialize">
+<area shape="rect" id="Node000001" title="Constructor." alt="" coords="252,144,450,189"/>
+<area shape="rect" id="Node000002" href="$dd/d48/classgalaxy_1_1flags_1_1DontSerialize.html#a28b83b7e110b02e8d8bad7d9a08dd0e9" title="Copy constructor." alt="" coords="5,5,204,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="308,134,260,100,202,65,178,53,177,48,205,60,263,95,313,134"/>
+<area shape="rect" id="Node000003" href="$dd/d48/classgalaxy_1_1flags_1_1DontSerialize.html#ac87f3b7fac9a0c65b4d83f2db029d77c" title="Move constructor." alt="" coords="5,75,204,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="252,140,187,123,186,117,257,138"/>
+<area shape="rect" id="Node000004" href="$dd/d48/classgalaxy_1_1flags_1_1DontSerialize.html#a4990b36546f2ef67d91493b271805e26" title="Copy assignment operator." alt="" coords="5,144,204,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="233,167,205,169,203,164,238,165"/>
+<area shape="rect" id="Node000005" href="$dd/d48/classgalaxy_1_1flags_1_1DontSerialize.html#a99db7d9b2d43cdfd1dfbf62fe8e8d31d" title="Move assignment operator." alt="" coords="5,213,204,258"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="252,195,187,215,185,210,257,192"/>
+<area shape="rect" id="Node000006" href="$dd/d48/classgalaxy_1_1flags_1_1DontSerialize.html#a6fede2e0bac4be061192050486926a74" title="Destructor." alt="" coords="5,283,204,327"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="313,197,263,237,205,273,179,285,177,280,202,268,260,233,308,200"/>
+</map>

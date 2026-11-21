@@ -1,10 +1,7 @@
 var searchData=
 [
-  ['loader_0',['Loader',['../db/dbf/structgalaxy_1_1Loader.html',1,'galaxy']]],
-  ['loader_3c_20media_3a_3asound_20_3e_1',['Loader&lt; media::Sound &gt;',['../db/dbf/structgalaxy_1_1Loader.html',1,'galaxy']]],
-  ['log_2',['Log',['../dd/dd3/classgalaxy_1_1Log.html',1,'galaxy']]],
-  ['logmessage_3',['LogMessage',['../d6/d64/structgalaxy_1_1LogMessage.html',1,'galaxy']]],
-  ['logpanel_4',['LogPanel',['../d3/daa/classgalaxy_1_1LogPanel.html',1,'galaxy']]],
-  ['lostfocus_5',['LostFocus',['../dc/d92/structgalaxy_1_1LostFocus.html',1,'galaxy']]],
-  ['lua_6',['Lua',['../d3/ddf/classgalaxy_1_1Lua.html',1,'galaxy']]]
+  ['keyboard_0',['Keyboard',['../d8/db2/classgalaxy_1_1Keyboard.html',1,'galaxy']]],
+  ['keyinput_1',['KeyInput',['../d6/d71/structgalaxy_1_1KeyInput.html',1,'galaxy']]],
+  ['keypressed_2',['KeyPressed',['../d0/d11/structgalaxy_1_1KeyPressed.html',1,'galaxy']]],
+  ['keyreleased_3',['KeyReleased',['../d5/d60/structgalaxy_1_1KeyReleased.html',1,'galaxy']]]
 ];

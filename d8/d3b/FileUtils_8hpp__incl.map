@@ -1,13 +1,13 @@
 <map id="galaxy/src/galaxy/fs/FileUtils.hpp" name="galaxy/src/galaxy/fs/FileUtils.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="123,5,277,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,88,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,48,82,89,80,85,162,43"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="112,93,288,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="203,46,203,79,197,79,197,46"/>
-<area shape="rect" id="Node000004" href="$d8/db6/FileError_8hpp.html" title=" " alt="" coords="313,93,479,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="248,43,355,86,353,91,246,48"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="299,167,389,192"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="390,121,363,157,358,154,385,117"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="413,167,480,192"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="407,117,433,154,428,157,402,121"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="122,5,274,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,87,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,53,85,93,82,88,159,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="110,98,286,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="199,48,200,83,196,81,197,53"/>
+<area shape="rect" id="Node000004" href="$d8/db6/FileError_8hpp.html" title=" " alt="" coords="310,98,476,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="250,48,350,91,345,92,249,53"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="297,174,387,201"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="386,125,361,163,358,158,381,127"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="411,174,476,201"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="403,124,428,162,423,160,401,129"/>
 </map>

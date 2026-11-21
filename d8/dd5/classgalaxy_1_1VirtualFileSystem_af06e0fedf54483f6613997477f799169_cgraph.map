@@ -1,43 +1,43 @@
 <map id="galaxy::VirtualFileSystem::VirtualFileSystem" name="galaxy::VirtualFileSystem::VirtualFileSystem">
-<area shape="rect" id="Node000001" title="Constructor." alt="" coords="5,521,193,561"/>
-<area shape="rect" id="Node000002" href="$df/d23/structgalaxy_1_1Settings.html#a973d4cb94dea385fd095e99cb8d79c20" title="Name of packed assets file." alt="" coords="241,5,448,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,520,118,419,148,275,167,201,189,133,213,78,239,40,244,36,248,40,243,44,218,80,194,135,172,202,153,276,123,420,106,521"/>
-<area shape="rect" id="Node000003" href="$df/d23/structgalaxy_1_1Settings.html#a8e8e8205de8e6534d17d71b89c57bcc7" title="Main data directory." alt="" coords="245,55,445,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="98,520,102,441,109,386,120,325,138,262,163,200,196,141,239,91,247,85,250,89,243,95,201,144,168,202,143,264,126,326,114,387,107,441,103,521"/>
-<area shape="rect" id="Node000004" href="$df/d23/structgalaxy_1_1Settings.html#a688bb9fb459a4a5b10e547daea875832" title="Animation data location." alt="" coords="257,105,433,145"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="99,520,108,451,130,353,148,300,172,247,202,198,239,155,244,151,248,155,243,159,206,201,176,250,153,302,135,355,113,452,105,521"/>
-<area shape="rect" id="Node000005" href="$df/d23/structgalaxy_1_1Settings.html#ae396f4971f441080b9657dc7de6b0e4f" title="Font asset location." alt="" coords="257,169,433,209"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="101,520,113,461,138,380,156,337,179,294,207,254,240,219,245,214,249,218,243,223,211,257,184,297,161,339,143,382,118,462,106,521"/>
-<area shape="rect" id="Node000006" href="$df/d23/structgalaxy_1_1Settings.html#aa3fd50d09a7fbaa8d78b51e1eb0c409a" title="Maps asset location." alt="" coords="257,233,433,273"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="104,519,119,471,147,408,186,341,211,310,240,283,246,278,249,282,243,287,215,313,191,344,152,410,124,473,109,521"/>
-<area shape="rect" id="Node000007" href="$df/d23/structgalaxy_1_1Settings.html#a68ed0e57e329e116448d38092f999310" title="Music asset location." alt="" coords="257,297,433,337"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="108,519,127,482,156,436,194,388,240,347,249,341,251,345,243,351,198,392,161,439,132,485,112,522"/>
-<area shape="rect" id="Node000008" href="$df/d23/structgalaxy_1_1Settings.html#a2352e26b2745352fd00a8b9a509c33bc" title="Prefab asset location." alt="" coords="257,361,433,401"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="116,519,168,465,202,436,240,410,253,404,255,408,243,415,206,440,171,469,120,522"/>
-<area shape="rect" id="Node000009" href="$df/d23/structgalaxy_1_1Settings.html#a68ea6105fe3d605a8fe0bd4ddb8e802c" title="Scripts asset location." alt="" coords="257,425,433,465"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="140,518,240,474,262,467,263,472,242,479,142,523"/>
-<area shape="rect" id="Node000010" href="$df/d23/structgalaxy_1_1Settings.html#aa38ca27ed949489f949b647d80f6ea84" title="SFX asset location." alt="" coords="257,489,433,529"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="193,526,243,519,243,525,194,531"/>
-<area shape="rect" id="Node000011" href="$df/d23/structgalaxy_1_1Settings.html#a502514ef6ee9552ee9ec7c01771ea3b5" title="Shaders asset location." alt="" coords="257,553,433,593"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="194,550,243,557,243,562,193,556"/>
-<area shape="rect" id="Node000012" href="$df/d23/structgalaxy_1_1Settings.html#a2794234a7da888721fb4f3d4f4090de1" title="Textures asset location." alt="" coords="257,617,433,657"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="142,558,242,602,263,610,262,615,240,607,140,563"/>
-<area shape="rect" id="Node000013" href="$df/d23/structgalaxy_1_1Settings.html#a591b1a40295208bdabb68802b0c70dd3" title="UI asset location." alt="" coords="257,681,433,721"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="120,559,171,612,206,641,243,666,255,673,253,678,240,671,202,646,168,616,116,563"/>
-<area shape="rect" id="Node000014" href="$df/d23/structgalaxy_1_1Settings.html#ac8246651c6c35d660db4da72c15cc487" title="Video asset location." alt="" coords="257,745,433,785"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="112,560,132,596,161,642,198,690,243,731,251,736,249,741,240,735,194,693,156,645,127,599,108,562"/>
-<area shape="rect" id="Node000015" href="$df/d23/structgalaxy_1_1Settings.html#a3447c1313b393c9cc00c3ddc438f2599" title="Voice asset location." alt="" coords="257,809,433,849"/>
-<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="109,560,124,608,152,671,191,738,215,768,243,795,249,799,246,804,240,799,211,772,186,741,147,674,119,610,104,562"/>
-<area shape="rect" id="Node000016" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#af805106cad1d432f592b4213a3e28e14" title="Creates an empty folder in the filesystem relative to the root." alt="" coords="251,873,439,913"/>
-<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="106,560,118,619,143,699,161,742,184,785,211,824,243,859,249,863,245,867,240,863,207,828,179,788,156,745,138,701,113,620,101,561"/>
-<area shape="rect" id="Node000018" href="$d2/dc7/namespacegalaxy_1_1log.html#ab5128f3f602b3877607f258a52bc0ff4" title="Call a physfs function with error handling and logs a message for you." alt="" coords="518,930,662,970"/>
-<area shape="poly" id="edge19_Node000001_Node000018" title=" " alt="" coords="104,561,109,632,117,680,129,732,147,786,171,837,203,884,243,923,272,941,304,954,338,963,373,969,441,971,504,965,505,970,442,976,372,974,337,969,302,959,270,946,240,927,199,887,166,840,142,788,124,734,112,681,104,633,98,561"/>
-<area shape="rect" id="Node000019" href="$df/d23/structgalaxy_1_1Settings.html#a0cfe5e4897178c7a08c2b1b4c2eae1e2" title="Current root directory of application, unless it has been changed." alt="" coords="253,988,437,1013"/>
-<area shape="poly" id="edge20_Node000001_Node000019" title=" " alt="" coords="104,561,110,636,130,745,148,805,172,864,203,919,243,967,261,980,258,984,240,971,199,922,167,866,143,807,125,747,105,637,98,561"/>
-<area shape="rect" id="Node000020" href="$df/d23/structgalaxy_1_1Settings.html#a63077443966b4774610d887a7c21a943" title="Should asset data be read from pack or assets dir." alt="" coords="266,1038,423,1078"/>
-<area shape="poly" id="edge21_Node000001_Node000020" title=" " alt="" coords="103,561,106,645,112,704,123,769,140,838,165,905,199,968,243,1024,256,1034,252,1038,239,1028,195,971,160,907,135,839,118,771,107,705,101,646,98,561"/>
-<area shape="rect" id="Node000017" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a797be7bc1eb042bb9d5bc55f776ca64e" title="Does the file exist in the vfs." alt="" coords="496,842,684,882"/>
-<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="438,878,482,873,483,878,439,884"/>
-<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="431,910,505,928,504,933,430,915"/>
-<area shape="poly" id="edge18_Node000018_Node000018" title=" " alt="" coords="544,930,542,920,549,911,565,905,590,903,619,906,634,913,632,918,617,911,590,909,566,911,552,915,547,921,549,929"/>
+<area shape="rect" id="Node000001" title="Constructor." alt="" coords="5,560,193,604"/>
+<area shape="rect" id="Node000002" href="$df/d23/structgalaxy_1_1Settings.html#a973d4cb94dea385fd095e99cb8d79c20" title="Name of packed assets file." alt="" coords="241,5,447,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,559,117,450,146,296,165,216,187,144,211,84,239,44,246,40,244,44,243,48,216,87,192,146,170,218,151,297,122,451,106,560"/>
+<area shape="rect" id="Node000003" href="$df/d23/structgalaxy_1_1Settings.html#a8e8e8205de8e6534d17d71b89c57bcc7" title="Main data directory." alt="" coords="244,57,444,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="97,559,99,473,105,413,116,347,133,279,159,212,193,149,239,95,245,92,242,96,243,98,198,152,163,214,138,281,121,349,110,414,105,473,102,559"/>
+<area shape="rect" id="Node000004" href="$df/d23/structgalaxy_1_1Settings.html#a688bb9fb459a4a5b10e547daea875832" title="Animation data location." alt="" coords="256,109,432,154"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="99,559,106,484,127,378,145,321,169,264,200,211,239,164,245,161,242,165,243,168,204,214,174,267,150,323,132,380,111,485,104,559"/>
+<area shape="rect" id="Node000005" href="$df/d23/structgalaxy_1_1Settings.html#ae396f4971f441080b9657dc7de6b0e4f" title="Font asset location." alt="" coords="256,178,432,223"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="100,559,112,495,136,408,154,361,177,315,205,272,239,233,246,230,243,234,243,237,209,275,181,318,159,363,141,410,117,496,106,560"/>
+<area shape="rect" id="Node000006" href="$df/d23/structgalaxy_1_1Settings.html#aa3fd50d09a7fbaa8d78b51e1eb0c409a" title="Maps asset location." alt="" coords="256,248,432,292"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="103,559,118,506,145,438,185,366,210,332,239,303,247,299,244,303,242,306,214,336,189,368,150,440,123,508,108,560"/>
+<area shape="rect" id="Node000007" href="$df/d23/structgalaxy_1_1Settings.html#a68ed0e57e329e116448d38092f999310" title="Music asset location." alt="" coords="256,317,432,362"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="107,558,126,518,155,468,193,416,239,372,248,368,245,372,242,376,197,420,160,471,131,520,112,560"/>
+<area shape="rect" id="Node000008" href="$df/d23/structgalaxy_1_1Settings.html#a2352e26b2745352fd00a8b9a509c33bc" title="Prefab asset location." alt="" coords="256,386,432,431"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="116,558,167,500,202,468,239,441,252,436,248,440,242,445,205,472,171,503,120,560"/>
+<area shape="rect" id="Node000009" href="$df/d23/structgalaxy_1_1Settings.html#a68ea6105fe3d605a8fe0bd4ddb8e802c" title="Scripts asset location." alt="" coords="256,456,432,500"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="141,557,240,510,259,504,255,508,242,515,145,561"/>
+<area shape="rect" id="Node000010" href="$df/d23/structgalaxy_1_1Settings.html#aa38ca27ed949489f949b647d80f6ea84" title="SFX asset location." alt="" coords="256,525,432,570"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="192,566,243,560,239,564,195,571"/>
+<area shape="rect" id="Node000011" href="$df/d23/structgalaxy_1_1Settings.html#a502514ef6ee9552ee9ec7c01771ea3b5" title="Shaders asset location." alt="" coords="256,594,432,639"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="192,593,243,600,239,603,194,598"/>
+<area shape="rect" id="Node000012" href="$df/d23/structgalaxy_1_1Settings.html#a2794234a7da888721fb4f3d4f4090de1" title="Textures asset location." alt="" coords="256,664,432,708"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="142,602,242,649,260,657,255,659,240,654,143,607"/>
+<area shape="rect" id="Node000013" href="$df/d23/structgalaxy_1_1Settings.html#a591b1a40295208bdabb68802b0c70dd3" title="UI asset location." alt="" coords="256,733,432,778"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="117,602,171,660,205,691,242,718,253,725,247,727,239,723,202,695,167,664,118,607"/>
+<area shape="rect" id="Node000014" href="$df/d23/structgalaxy_1_1Settings.html#ac8246651c6c35d660db4da72c15cc487" title="Video asset location." alt="" coords="256,802,432,847"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="110,602,131,643,160,693,197,744,242,788,249,793,244,794,239,792,193,747,155,696,126,646,110,607"/>
+<area shape="rect" id="Node000015" href="$df/d23/structgalaxy_1_1Settings.html#a3447c1313b393c9cc00c3ddc438f2599" title="Voice asset location." alt="" coords="256,872,432,916"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="106,602,123,656,150,724,189,795,214,828,242,857,248,863,243,863,239,861,210,832,185,798,145,726,118,657,106,607"/>
+<area shape="rect" id="Node000016" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#af805106cad1d432f592b4213a3e28e14" title="Creates an empty folder in the filesystem relative to the root." alt="" coords="250,941,438,986"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="103,602,117,667,141,754,159,800,181,846,209,889,243,927,247,932,242,932,239,930,205,892,177,849,154,803,136,756,112,669,103,607"/>
+<area shape="rect" id="Node000018" href="$d2/dc7/namespacegalaxy_1_1log.html#ab5128f3f602b3877607f258a52bc0ff4" title="Call a physfs function with error handling and logs a message for you." alt="" coords="517,1001,660,1046"/>
+<area shape="poly" id="edge19_Node000001_Node000018" title=" " alt="" coords="100,602,107,682,113,734,125,790,142,848,167,903,200,954,242,996,271,1014,303,1028,336,1037,370,1042,439,1045,504,1041,499,1042,439,1050,370,1048,335,1042,301,1033,269,1019,239,1000,196,957,162,906,137,850,120,792,108,735,101,683,100,607"/>
+<area shape="rect" id="Node000019" href="$df/d23/structgalaxy_1_1Settings.html#a0cfe5e4897178c7a08c2b1b4c2eae1e2" title="Current root directory of application, unless it has been changed." alt="" coords="252,1060,436,1088"/>
+<area shape="poly" id="edge20_Node000001_Node000019" title=" " alt="" coords="101,602,108,686,115,742,126,803,144,866,168,929,201,988,243,1040,256,1053,251,1052,239,1044,196,991,163,932,139,868,121,804,109,743,102,687,100,607"/>
+<area shape="rect" id="Node000020" href="$df/d23/structgalaxy_1_1Settings.html#a63077443966b4774610d887a7c21a943" title="Should asset data be read from pack or assets dir." alt="" coords="266,1112,422,1156"/>
+<area shape="poly" id="edge21_Node000001_Node000020" title=" " alt="" coords="100,602,104,694,110,757,120,826,137,898,163,970,197,1038,243,1097,255,1110,250,1109,239,1101,193,1040,158,972,132,900,115,827,104,757,99,695,99,607"/>
+<area shape="rect" id="Node000017" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a797be7bc1eb042bb9d5bc55f776ca64e" title="Does the file exist in the vfs." alt="" coords="495,908,682,952"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="437,948,482,944,477,945,439,953"/>
+<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="438,983,504,1002,499,1002,438,989"/>
+<area shape="poly" id="edge18_Node000018_Node000018" title=" " alt="" coords="542,999,541,991,549,982,565,976,589,974,615,977,632,986,627,986,614,982,589,979,566,981,552,986,546,992,547,1002"/>
 </map>

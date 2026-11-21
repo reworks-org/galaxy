@@ -1,9 +1,9 @@
 <map id="galaxy/src/galaxy/logging/LogLevel.hpp" name="galaxy/src/galaxy/logging/LogLevel.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="31,5,220,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,72,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,48,64,86,60,82,103,44"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="96,93,155,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="128,46,128,79,123,79,123,46"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="178,93,401,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="166,43,254,85,252,90,163,48"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="29,5,218,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,71,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,49,65,89,61,85,99,52"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="94,98,152,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="125,48,126,83,121,81,122,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="177,98,398,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="167,48,250,90,245,91,166,53"/>
 </map>

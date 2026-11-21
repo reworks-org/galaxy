@@ -1,4 +1,4 @@
 <map id="galaxy::ui::imgui_handle_events" name="galaxy::ui::imgui_handle_events">
-<area shape="rect" id="Node000001" title="Handle events in ImGui." alt="" coords="5,29,187,69"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="62,30,60,20,65,11,77,5,96,3,117,6,129,13,126,17,116,11,96,8,79,10,69,15,65,21,67,28"/>
+<area shape="rect" id="Node000001" title="Handle events in ImGui." alt="" coords="5,29,186,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="61,28,59,19,65,10,77,5,96,3,115,5,128,14,123,14,113,10,95,8,79,10,69,14,65,21,66,30"/>
 </map>

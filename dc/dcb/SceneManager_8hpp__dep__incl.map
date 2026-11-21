@@ -1,11 +1,11 @@
 <map id="galaxy/src/galaxy/scene/SceneManager.hpp" name="galaxy/src/galaxy/scene/SceneManager.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="289,5,467,45"/>
-<area shape="rect" id="Node000002" href="$d2/db6/Application_8cpp.html" title=" " alt="" coords="5,93,175,133"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="302,52,154,96,152,91,301,47"/>
-<area shape="rect" id="Node000003" href="$da/dda/LuaScene_8cpp.html" title=" " alt="" coords="199,93,362,133"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="348,56,304,95,300,91,345,52"/>
-<area shape="rect" id="Node000004" href="$da/d2c/SceneManager_8cpp.html" title=" " alt="" coords="386,93,565,133"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="411,52,456,91,452,95,408,56"/>
-<area shape="rect" id="Node000005" href="$d1/d41/ScenePanel_8cpp.html" title=" " alt="" coords="589,93,764,133"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="457,47,612,91,611,96,456,52"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="286,5,464,50"/>
+<area shape="rect" id="Node000002" href="$d2/db6/Application_8cpp.html" title=" " alt="" coords="5,98,174,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="295,54,159,100,157,95,290,56"/>
+<area shape="rect" id="Node000003" href="$da/dda/LuaScene_8cpp.html" title=" " alt="" coords="198,98,360,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="344,60,303,100,300,96,339,62"/>
+<area shape="rect" id="Node000004" href="$da/d2c/SceneManager_8cpp.html" title=" " alt="" coords="383,98,561,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="410,58,452,98,446,97,408,63"/>
+<area shape="rect" id="Node000005" href="$d1/d41/ScenePanel_8cpp.html" title=" " alt="" coords="586,98,759,143"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="461,52,604,97,598,98,460,57"/>
 </map>

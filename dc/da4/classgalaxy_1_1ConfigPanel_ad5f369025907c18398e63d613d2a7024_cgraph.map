@@ -1,8 +1,8 @@
 <map id="galaxy::ConfigPanel::do_array" name="galaxy::ConfigPanel::do_array">
-<area shape="rect" id="Node000001" title="Handles rendering array objects." alt="" coords="5,29,155,69"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="43,30,41,20,46,11,60,5,80,3,103,6,116,13,113,18,102,11,80,8,61,10,50,15,46,21,48,28"/>
-<area shape="rect" id="Node000002" href="$dc/da4/classgalaxy_1_1ConfigPanel.html#af59b519585651197c4b24781063fff51" title="Handles rendering json objects." alt="" coords="203,29,352,69"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="155,55,189,56,189,61,155,61"/>
-<area shape="poly" id="edge3_Node000002_Node000001" title=" " alt="" coords="202,43,169,43,169,38,202,38"/>
-<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="240,30,238,20,244,11,257,5,277,3,301,6,313,13,311,18,299,11,277,8,258,10,247,15,243,21,245,28"/>
+<area shape="rect" id="Node000001" title="Handles rendering array objects." alt="" coords="5,29,154,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="42,28,40,19,47,10,60,5,80,3,100,5,115,13,109,14,99,10,79,8,61,10,50,15,46,21,47,29"/>
+<area shape="rect" id="Node000002" href="$dc/da4/classgalaxy_1_1ConfigPanel.html#af59b519585651197c4b24781063fff51" title="Handles rendering json objects." alt="" coords="202,29,350,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="154,58,189,60,183,61,154,63"/>
+<area shape="poly" id="edge3_Node000002_Node000001" title=" " alt="" coords="199,43,169,45,169,40,204,43"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="238,27,237,19,243,10,256,5,276,3,297,5,311,14,306,13,295,10,276,8,258,10,247,15,242,21,243,30"/>
 </map>

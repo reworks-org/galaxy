@@ -4,6 +4,7 @@ var hierarchy =
     [ "galaxy::Cache&lt; Resource, SpecLoader &gt;", "d1/d4d/classgalaxy_1_1Cache.html", null ],
     [ "galaxy::Config", "db/d49/classgalaxy_1_1Config.html", null ],
     [ "galaxy::CPUInfo", "d5/df7/structgalaxy_1_1CPUInfo.html", null ],
+    [ "galaxy::flags::DontSerialize", "dd/d48/classgalaxy_1_1flags_1_1DontSerialize.html", null ],
     [ "galaxy::EntityManager", "d9/d4c/classgalaxy_1_1EntityManager.html", null ],
     [ "galaxy::Event", "df/d64/classgalaxy_1_1Event.html", [
       [ "galaxy::GainedFocus", "d4/db4/structgalaxy_1_1GainedFocus.html", null ],
@@ -51,7 +52,9 @@ var hierarchy =
     [ "galaxy::Serializable", "d6/d82/classgalaxy_1_1Serializable.html", [
       [ "galaxy::Scene", "df/dba/classgalaxy_1_1Scene.html", null ],
       [ "galaxy::SceneManager", "d1/dbc/classgalaxy_1_1SceneManager.html", null ],
-      [ "galaxy::SystemManager", "d5/d09/classgalaxy_1_1SystemManager.html", null ]
+      [ "galaxy::SystemManager", "d5/d09/classgalaxy_1_1SystemManager.html", null ],
+      [ "galaxy::components::Tag", "d8/d96/classgalaxy_1_1components_1_1Tag.html", null ],
+      [ "galaxy::flags::Disabled", "d3/d72/classgalaxy_1_1flags_1_1Disabled.html", null ]
     ] ],
     [ "galaxy::Settings", "df/d23/structgalaxy_1_1Settings.html", null ],
     [ "galaxy::Sink", "d2/d42/classgalaxy_1_1Sink.html", [

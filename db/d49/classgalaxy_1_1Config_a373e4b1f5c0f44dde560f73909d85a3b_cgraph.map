@@ -1,12 +1,12 @@
 <map id="galaxy::Config::load" name="galaxy::Config::load">
-<area shape="rect" id="Node000001" title="Loads config json from disk." alt="" coords="5,71,156,96"/>
-<area shape="rect" id="Node000002" href="$d8/d23/namespacegalaxy_1_1fileutils.html#adc50ca5dc7f96ff68c2904bed1b68d92" title="Read a non&#45;binary file on disk." alt="" coords="204,29,363,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,68,207,55,208,60,144,73"/>
-<area shape="rect" id="Node000004" href="$d8/d23/namespacegalaxy_1_1fileutils.html#a69e5da47690e6d988ec2e36da70a548a" title="Writes a non&#45;binary file to disk." alt="" coords="219,103,348,143"/>
-<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="146,93,206,105,205,111,145,99"/>
-<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="251,31,244,21,248,11,261,5,283,3,310,6,321,15,318,19,308,11,283,8,263,10,252,15,250,20,255,28"/>
-<area shape="rect" id="Node000003" href="$d5/d13/classgalaxy_1_1FileError.html#af59da9249f7eb1be4cd13096d8fc45e3" title="Constructor." alt="" coords="411,63,545,103"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="344,52,398,64,397,69,343,57"/>
-<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="348,108,396,97,397,103,349,113"/>
-<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="247,104,244,94,250,85,263,79,283,77,306,80,319,87,316,91,305,85,283,82,265,84,254,89,250,95,252,102"/>
+<area shape="rect" id="Node000001" title="Loads config json from disk." alt="" coords="5,72,155,100"/>
+<area shape="rect" id="Node000002" href="$d8/d23/namespacegalaxy_1_1fileutils.html#adc50ca5dc7f96ff68c2904bed1b68d92" title="Read a non&#45;binary file on disk." alt="" coords="203,29,360,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,69,200,60,196,62,149,74"/>
+<area shape="rect" id="Node000004" href="$d8/d23/namespacegalaxy_1_1fileutils.html#a69e5da47690e6d988ec2e36da70a548a" title="Writes a non&#45;binary file to disk." alt="" coords="217,105,346,150"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="151,98,205,111,200,111,151,103"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="248,28,242,20,247,11,260,5,281,3,304,5,318,14,313,14,303,10,281,8,261,10,250,15,248,20,253,29"/>
+<area shape="rect" id="Node000003" href="$d5/d13/classgalaxy_1_1FileError.html#af59da9249f7eb1be4cd13096d8fc45e3" title="Constructor." alt="" coords="408,64,542,108"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="347,55,396,68,390,68,347,60"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="345,111,390,104,395,103,346,116"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="244,103,243,95,249,86,262,80,281,78,302,81,316,89,311,89,301,86,281,83,263,85,252,90,248,96,249,106"/>
 </map>

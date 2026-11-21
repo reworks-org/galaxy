@@ -1,6 +1,6 @@
 <map id="galaxy::SceneManager::clear" name="galaxy::SceneManager::clear">
-<area shape="rect" id="Node000001" title="Removes all data." alt="" coords="5,29,175,69"/>
-<area shape="rect" id="Node000002" href="$da/d52/classgalaxy_1_1StateMachine.html#a580241845f7f49dcc9183d8bbf38d616" title=" " alt="" coords="223,29,385,69"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="175,47,209,47,209,52,175,52"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="264,30,262,20,268,10,282,5,304,3,329,6,343,13,340,18,327,11,304,8,284,10,271,15,267,21,269,28"/>
+<area shape="rect" id="Node000001" title="Removes all data." alt="" coords="5,29,174,74"/>
+<area shape="rect" id="Node000002" href="$da/d52/classgalaxy_1_1StateMachine.html#a580241845f7f49dcc9183d8bbf38d616" title=" " alt="" coords="222,29,383,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,49,209,51,204,52,174,54"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="262,27,260,19,267,10,281,5,302,3,326,5,341,14,335,14,324,10,302,8,283,10,270,15,265,21,266,30"/>
 </map>

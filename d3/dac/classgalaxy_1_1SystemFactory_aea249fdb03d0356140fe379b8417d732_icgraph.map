@@ -1,6 +1,6 @@
 <map id="galaxy::SystemFactory::register_system" name="galaxy::SystemFactory::register_system">
-<area shape="rect" id="Node000001" title="Registers a system into the engine." alt="" coords="223,29,392,69"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="344,18,331,11,307,8,287,10,274,15,270,21,272,28,267,30,264,20,271,10,285,5,307,3,333,6,346,13"/>
-<area shape="rect" id="Node000002" href="$d3/dac/classgalaxy_1_1SystemFactory.html#a73a0fd8fcf068cc6875ae2500087c211" title="Destructor." alt="" coords="5,29,175,69"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="209,52,175,52,175,47,209,47"/>
+<area shape="rect" id="Node000001" title="Registers a system into the engine." alt="" coords="222,29,390,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="340,14,328,10,306,8,286,10,273,15,268,21,269,30,265,27,263,19,270,10,284,5,306,3,329,5,345,14"/>
+<area shape="rect" id="Node000002" href="$d3/dac/classgalaxy_1_1SystemFactory.html#a73a0fd8fcf068cc6875ae2500087c211" title="Destructor." alt="" coords="5,29,174,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="204,52,174,54,174,49,209,51"/>
 </map>

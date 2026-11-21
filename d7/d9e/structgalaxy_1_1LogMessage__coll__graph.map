@@ -1,7 +1,7 @@
 <map id="galaxy::LogMessage" name="galaxy::LogMessage">
-<area shape="rect" id="Node000001" title="Parts of a log message to be passed to sinks." alt="" coords="5,351,152,436"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="39,135,118,200"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,200,81,334,76,334,76,200"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="13,5,144,85"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="81,99,81,134,76,134,76,99"/>
+<area shape="rect" id="Node000001" title="Parts of a log message to be passed to sinks." alt="" coords="5,379,148,473"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="39,144,114,216"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,214,79,362,74,362,74,217"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="13,5,140,95"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="77,107,79,144,74,144,76,112"/>
 </map>

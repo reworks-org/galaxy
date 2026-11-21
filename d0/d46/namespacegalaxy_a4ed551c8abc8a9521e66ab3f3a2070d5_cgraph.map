@@ -1,9 +1,9 @@
 <map id="galaxy::fileutils_write_wrapper" name="galaxy::fileutils_write_wrapper">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,167,69"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="50,30,48,20,53,11,66,5,86,3,109,6,121,13,118,17,107,11,86,8,68,10,57,15,53,21,55,28"/>
-<area shape="rect" id="Node000002" href="$d8/d23/namespacegalaxy_1_1fileutils.html#a69e5da47690e6d988ec2e36da70a548a" title="Writes a non&#45;binary file to disk." alt="" coords="215,29,344,69"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="167,47,201,47,201,52,167,52"/>
-<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="245,30,243,20,249,11,261,5,279,3,301,6,312,13,309,17,299,11,279,8,262,10,252,15,249,21,251,28"/>
-<area shape="rect" id="Node000003" href="$d5/d13/classgalaxy_1_1FileError.html#af59da9249f7eb1be4cd13096d8fc45e3" title="Constructor." alt="" coords="392,29,527,69"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="344,47,379,47,379,52,344,52"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,166,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="48,28,47,19,53,10,66,5,86,3,106,5,120,13,115,14,105,10,85,8,68,10,57,15,52,21,54,29"/>
+<area shape="rect" id="Node000002" href="$d8/d23/namespacegalaxy_1_1fileutils.html#a69e5da47690e6d988ec2e36da70a548a" title="Writes a non&#45;binary file to disk." alt="" coords="214,29,342,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="166,49,201,51,195,52,166,54"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="243,27,242,19,248,10,260,5,278,3,297,5,310,14,305,13,296,10,278,8,261,10,251,14,247,21,248,30"/>
+<area shape="rect" id="Node000003" href="$d5/d13/classgalaxy_1_1FileError.html#af59da9249f7eb1be4cd13096d8fc45e3" title="Constructor." alt="" coords="390,29,524,74"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="342,49,377,52,372,52,343,54"/>
 </map>

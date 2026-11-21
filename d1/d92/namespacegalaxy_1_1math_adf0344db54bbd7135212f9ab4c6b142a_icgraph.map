@@ -1,38 +1,38 @@
 <map id="galaxy::math::random" name="galaxy::math::random">
-<area shape="rect" id="Node000001" title="Generate a random number of type T." alt="" coords="1263,193,1428,219"/>
-<area shape="poly" id="edge13_Node000001_Node000001" title=" " alt="" coords="1387,184,1376,175,1345,172,1320,174,1307,179,1305,184,1312,191,1308,195,1299,185,1304,175,1319,169,1345,167,1378,171,1390,180"/>
-<area shape="rect" id="Node000002" href="$d3/ddf/classgalaxy_1_1Lua.html#a666436b73710f7291b6526df08bb5570" title="Injects math stuff into Lua." alt="" coords="783,193,964,219"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1319,186,1273,151,1244,134,1214,122,1158,107,1113,103,1069,108,1013,122,976,136,942,156,891,195,887,191,939,152,974,132,1011,117,1068,102,1113,97,1159,102,1216,117,1246,129,1276,146,1322,182"/>
-<area shape="rect" id="Node000012" href="$d1/d92/namespacegalaxy_1_1math.html#ab59c723d503abbbac0e87b58ad6efcf9" title="Generate a random vec2." alt="" coords="1012,156,1215,181"/>
-<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="1252,194,1192,184,1193,179,1253,188"/>
-<area shape="rect" id="Node000013" href="$d1/d92/namespacegalaxy_1_1math.html#a50ce6c7f3195fd6b4686ba572a33b1aa" title="Generate a random vec3." alt="" coords="1012,229,1215,255"/>
-<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="1250,223,1196,232,1195,227,1249,218"/>
-<area shape="rect" id="Node000014" href="$d1/d92/namespacegalaxy_1_1math.html#acc85c39820381d5834ca43090cf05fcf" title="Generate a random vec4." alt="" coords="1012,303,1215,328"/>
-<area shape="poly" id="edge20_Node000001_Node000014" title=" " alt="" coords="1306,227,1142,305,1140,300,1304,222"/>
-<area shape="rect" id="Node000003" href="$d3/ddf/classgalaxy_1_1Lua.html#a455bec072291685272d4817e5a524b8e" title="Inject everything into Lua." alt="" coords="595,156,735,181"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="788,193,734,184,735,179,789,188"/>
-<area shape="rect" id="Node000011" href="$d3/ddf/classgalaxy_1_1Lua.html#aae9d4d7a78137a94b4b3b8643fc83b96" title="Not supposed to be created." alt="" coords="601,229,728,255"/>
-<area shape="poly" id="edge11_Node000002_Node000011" title=" " alt="" coords="787,224,729,234,728,229,786,218"/>
-<area shape="rect" id="Node000004" href="$dd/d33/classgalaxy_1_1App.html#ad8b70300193be65d0ba1e29da3f001c2" title="Setup scripting module." alt="" coords="404,121,547,161"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="580,159,547,154,548,149,581,154"/>
-<area shape="rect" id="Node000010" href="$d3/ddf/classgalaxy_1_1Lua.html#afe5ee0b484dc8aeb2cb29b260d1e5ab9" title="Default destructor." alt="" coords="406,185,545,211"/>
-<area shape="poly" id="edge10_Node000003_Node000010" title=" " alt="" coords="581,184,545,190,544,185,580,179"/>
-<area shape="rect" id="Node000005" href="$dd/d33/classgalaxy_1_1App.html#a28723cb033948f652d6d92e1c27b4150" title="Default constructor." alt="" coords="225,103,356,128"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="390,132,356,127,357,122,391,126"/>
-<area shape="rect" id="Node000008" href="$dd/d33/classgalaxy_1_1App.html#ac7ce8b15c36b2501c0915d4af7f45db5" title="Move assignment operator." alt="" coords="5,153,177,179"/>
-<area shape="poly" id="edge9_Node000004_Node000008" title=" " alt="" coords="390,149,178,163,177,158,390,144"/>
-<area shape="rect" id="Node000006" href="$dd/d33/classgalaxy_1_1App.html#af894f3796d6c5a590cb8d81520437d09" title="Move constructor." alt="" coords="26,5,157,31"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="261,96,222,70,176,44,146,33,148,28,178,40,225,65,264,92"/>
-<area shape="rect" id="Node000007" href="$dd/d33/classgalaxy_1_1App.html#a0acf206b4852757b870a4a18a2151134" title="Copy constructor." alt="" coords="26,55,157,80"/>
-<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="223,102,144,83,145,77,225,97"/>
-<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="227,134,143,156,141,151,226,129"/>
-<area shape="rect" id="Node000009" href="$dd/d33/classgalaxy_1_1App.html#a40d1ecf5c7bd715ef3f17e0c2ebb1f0b" title="Copy assignment operator." alt="" coords="5,104,177,129"/>
-<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="212,119,178,119,178,113,212,113"/>
-<area shape="poly" id="edge12_Node000011_Node000011" title=" " alt="" coords="698,219,689,211,665,208,645,210,634,215,632,220,638,228,633,231,627,221,630,211,643,205,665,203,691,206,702,215"/>
-<area shape="poly" id="edge15_Node000012_Node000002" title=" " alt="" coords="1018,186,956,196,955,191,1017,181"/>
-<area shape="poly" id="edge16_Node000012_Node000012" title=" " alt="" coords="1155,147,1144,138,1113,135,1088,137,1075,142,1073,147,1080,154,1076,158,1067,148,1072,138,1087,132,1113,129,1146,133,1158,143"/>
-<area shape="poly" id="edge18_Node000013_Node000002" title=" " alt="" coords="1014,230,958,221,959,216,1015,225"/>
-<area shape="poly" id="edge19_Node000013_Node000013" title=" " alt="" coords="1155,220,1144,211,1113,208,1088,210,1075,215,1073,220,1080,227,1076,231,1067,221,1072,211,1087,205,1113,203,1146,207,1158,216"/>
-<area shape="poly" id="edge21_Node000014_Node000002" title=" " alt="" coords="1071,299,901,221,903,216,1073,295"/>
-<area shape="poly" id="edge22_Node000014_Node000014" title=" " alt="" coords="1155,294,1144,285,1113,281,1088,283,1075,288,1073,294,1080,301,1076,304,1067,294,1072,284,1087,278,1113,276,1146,280,1158,289"/>
+<area shape="rect" id="Node000001" title="Generate a random number of type T." alt="" coords="1258,203,1423,230"/>
+<area shape="poly" id="edge13_Node000001_Node000001" title=" " alt="" coords="1379,187,1366,184,1340,181,1316,183,1303,188,1300,193,1306,203,1301,201,1295,194,1300,184,1315,178,1341,176,1368,179,1384,188"/>
+<area shape="rect" id="Node000002" href="$d3/ddf/classgalaxy_1_1Lua.html#a666436b73710f7291b6526df08bb5570" title="Injects math stuff into Lua." alt="" coords="780,203,960,230"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1312,192,1267,159,1239,143,1209,131,1154,116,1109,112,1064,117,1009,131,973,146,939,165,888,205,885,200,936,161,970,141,1007,126,1063,111,1109,106,1155,111,1211,126,1241,138,1270,155,1317,193"/>
+<area shape="rect" id="Node000012" href="$d1/d92/namespacegalaxy_1_1math.html#ab59c723d503abbbac0e87b58ad6efcf9" title="Generate a random vec2." alt="" coords="1008,164,1210,192"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="1240,200,1196,195,1196,190,1246,200"/>
+<area shape="rect" id="Node000013" href="$d1/d92/namespacegalaxy_1_1math.html#a50ce6c7f3195fd6b4686ba572a33b1aa" title="Generate a random vec3." alt="" coords="1008,240,1210,268"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="1246,232,1200,242,1199,237,1240,233"/>
+<area shape="rect" id="Node000014" href="$d1/d92/namespacegalaxy_1_1math.html#acc85c39820381d5834ca43090cf05fcf" title="Generate a random vec4." alt="" coords="1008,316,1210,344"/>
+<area shape="poly" id="edge20_Node000001_Node000014" title=" " alt="" coords="1300,237,1140,318,1139,313,1294,238"/>
+<area shape="rect" id="Node000003" href="$d3/ddf/classgalaxy_1_1Lua.html#a455bec072291685272d4817e5a524b8e" title="Inject everything into Lua." alt="" coords="592,164,732,192"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="774,199,732,193,732,188,780,199"/>
+<area shape="rect" id="Node000011" href="$d3/ddf/classgalaxy_1_1Lua.html#aae9d4d7a78137a94b4b3b8643fc83b96" title="Not supposed to be created." alt="" coords="599,240,725,268"/>
+<area shape="poly" id="edge11_Node000002_Node000011" title=" " alt="" coords="777,233,726,245,725,240,771,234"/>
+<area shape="rect" id="Node000004" href="$dd/d33/classgalaxy_1_1App.html#ad8b70300193be65d0ba1e29da3f001c2" title="Setup scripting module." alt="" coords="403,126,544,171"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="574,165,545,162,544,157,580,164"/>
+<area shape="rect" id="Node000010" href="$d3/ddf/classgalaxy_1_1Lua.html#afe5ee0b484dc8aeb2cb29b260d1e5ab9" title="Default destructor." alt="" coords="405,195,542,222"/>
+<area shape="poly" id="edge10_Node000003_Node000010" title=" " alt="" coords="574,192,543,200,542,195,580,191"/>
+<area shape="rect" id="Node000005" href="$dd/d33/classgalaxy_1_1App.html#a28723cb033948f652d6d92e1c27b4150" title="Default constructor." alt="" coords="225,109,355,137"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="385,137,356,135,355,130,390,136"/>
+<area shape="rect" id="Node000008" href="$dd/d33/classgalaxy_1_1App.html#ac7ce8b15c36b2501c0915d4af7f45db5" title="Move assignment operator." alt="" coords="5,161,177,189"/>
+<area shape="poly" id="edge9_Node000004_Node000008" title=" " alt="" coords="386,157,178,172,177,167,389,152"/>
+<area shape="rect" id="Node000006" href="$dd/d33/classgalaxy_1_1App.html#af894f3796d6c5a590cb8d81520437d09" title="Move constructor." alt="" coords="26,5,156,33"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="257,100,220,74,175,48,147,36,146,31,178,43,223,70,262,99"/>
+<area shape="rect" id="Node000007" href="$dd/d33/classgalaxy_1_1App.html#a0acf206b4852757b870a4a18a2151134" title="Copy constructor." alt="" coords="26,57,156,85"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="217,106,148,88,146,83,221,103"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="217,143,148,163,146,158,221,140"/>
+<area shape="rect" id="Node000009" href="$dd/d33/classgalaxy_1_1App.html#a40d1ecf5c7bd715ef3f17e0c2ebb1f0b" title="Copy assignment operator." alt="" coords="5,109,177,137"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="207,124,178,126,176,121,211,122"/>
+<area shape="poly" id="edge12_Node000011_Node000011" title=" " alt="" coords="693,224,683,221,662,219,643,221,632,225,629,231,634,241,629,238,624,231,628,222,641,215,662,213,684,216,698,225"/>
+<area shape="poly" id="edge15_Node000012_Node000002" title=" " alt="" coords="1007,194,960,205,960,199,1002,195"/>
+<area shape="poly" id="edge16_Node000012_Node000012" title=" " alt="" coords="1147,148,1135,145,1109,143,1085,145,1072,149,1068,155,1074,164,1069,162,1063,155,1068,145,1084,139,1109,137,1136,140,1153,149"/>
+<area shape="poly" id="edge18_Node000013_Node000002" title=" " alt="" coords="998,237,961,233,961,228,1004,237"/>
+<area shape="poly" id="edge19_Node000013_Node000013" title=" " alt="" coords="1147,224,1135,221,1109,219,1085,221,1072,225,1068,231,1074,241,1069,238,1063,231,1068,221,1084,215,1109,213,1136,216,1153,225"/>
+<area shape="poly" id="edge21_Node000014_Node000002" title=" " alt="" coords="1061,309,901,234,902,228,1067,309"/>
+<area shape="poly" id="edge22_Node000014_Node000014" title=" " alt="" coords="1147,300,1135,297,1109,295,1085,297,1072,301,1068,307,1074,317,1069,314,1063,307,1068,297,1084,291,1109,289,1136,292,1152,301"/>
 </map>

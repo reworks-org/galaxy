@@ -1,7 +1,7 @@
 <map id="galaxy/src/galaxy/entity/EntityManager.cpp" name="galaxy/src/galaxy/entity/EntityManager.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,184,45"/>
-<area shape="rect" id="Node000002" href="$d5/d87/EntityManager_8hpp.html" title=" " alt="" coords="23,93,167,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,46,97,79,92,79,92,46"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="9,167,180,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,119,97,153,92,153,92,119"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,184,50"/>
+<area shape="rect" id="Node000002" href="$d5/d87/EntityManager_8hpp.html" title=" " alt="" coords="23,98,166,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,48,97,83,92,82,93,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="10,174,179,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="96,124,97,159,92,157,93,128"/>
 </map>

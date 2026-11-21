@@ -1,15 +1,15 @@
 <map id="galaxy/src/galaxy/lua/injects/LuaEntt.cpp" name="galaxy/src/galaxy/lua/injects/LuaEntt.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="385,5,546,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,152,133"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="385,47,166,95,165,90,384,42"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="176,101,368,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="424,48,311,98,309,93,422,43"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="392,93,539,133"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="468,46,468,79,463,79,463,46"/>
-<area shape="rect" id="Node000005" href="$d5/ddd/Pragma_8hpp.html" title=" " alt="" coords="563,101,771,126"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="511,43,628,93,626,98,508,48"/>
-<area shape="rect" id="Node000007" href="$de/d92/Lua_8hpp.html" title=" " alt="" coords="795,101,880,126"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="547,38,659,61,783,91,794,94,792,99,782,96,658,66,546,43"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="587,181,746,207"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="669,126,669,167,664,167,664,126"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="383,5,544,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,151,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="382,50,167,100,165,95,384,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="174,106,366,134"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="419,50,313,102,311,97,415,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="390,98,536,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="465,48,466,84,461,81,462,52"/>
+<area shape="rect" id="Node000005" href="$d5/ddd/Pragma_8hpp.html" title=" " alt="" coords="561,106,768,134"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="512,48,624,100,619,100,511,53"/>
+<area shape="rect" id="Node000007" href="$de/d92/Lua_8hpp.html" title=" " alt="" coords="792,106,876,134"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="544,40,657,63,781,95,792,101,786,101,780,101,656,68,544,45"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="586,191,744,218"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="667,133,667,177,663,173,663,137"/>
 </map>

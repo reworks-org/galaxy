@@ -1,0 +1,11 @@
+<map id="galaxy/src/galaxy/components/Tag.cpp" name="galaxy/src/galaxy/components/Tag.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="33,5,254,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,151,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,53,100,87,96,84,128,48"/>
+<area shape="rect" id="Node000003" href="$d0/d5a/Tag_8hpp.html" title=" " alt="" coords="174,98,246,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="161,48,192,85,187,86,161,53"/>
+<area shape="rect" id="Node000004" href="$d0/d15/Serializable_8hpp.html" title=" " alt="" coords="104,174,316,201"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="211,124,212,159,208,157,209,128"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="122,249,298,277"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="212,200,212,235,208,232,208,204"/>
+</map>

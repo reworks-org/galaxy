@@ -1,5 +1,5 @@
 <map id="galaxy::KeyPressed" name="galaxy::KeyPressed">
-<area shape="rect" id="Node000001" title="Contains data on key that was pressed." alt="" coords="5,259,145,404"/>
-<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="23,5,128,211"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,225,78,258,73,258,73,225"/>
+<area shape="rect" id="Node000001" title="Contains data on key that was pressed." alt="" coords="5,282,142,444"/>
+<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="22,5,126,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,247,76,283,71,282,73,252"/>
 </map>

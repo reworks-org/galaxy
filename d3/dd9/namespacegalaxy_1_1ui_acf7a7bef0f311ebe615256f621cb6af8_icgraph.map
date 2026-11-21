@@ -1,4 +1,4 @@
 <map id="galaxy::ui::imgui_notify_info" name="galaxy::ui::imgui_notify_info">
-<area shape="rect" id="Node000001" title="ImGui info notification." alt="" coords="5,29,212,55"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="145,20,135,11,109,8,87,10,75,15,73,20,79,28,75,31,68,21,71,11,85,5,109,3,137,6,149,15"/>
+<area shape="rect" id="Node000001" title="ImGui info notification." alt="" coords="5,29,211,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="141,14,131,10,108,8,87,10,75,15,72,20,78,29,72,28,67,20,71,11,85,5,108,3,132,5,147,14"/>
 </map>

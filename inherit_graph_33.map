@@ -1,3 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$df/d85/classgalaxy_1_1ZLib.html" title="Zip (de)compressor." alt="" coords="5,5,107,31"/>
+<area shape="rect" id="Node000000" href="$d3/d81/classgalaxy_1_1WindowBindable.html" title="Allows you to bind a base class to the window." alt="" coords="5,32,187,60"/>
+<area shape="rect" id="Node000001" href="$d8/db2/classgalaxy_1_1Keyboard.html" title="Physical keyboard device and state management." alt="" coords="235,5,368,33"/>
+<area shape="poly" id="edge28_Node000000_Node000001" title=" " alt="" coords="201,29,237,27,232,28,202,35"/>
+<area shape="rect" id="Node000002" href="$d4/d5d/classgalaxy_1_1Mouse.html" title="Physical mouse device and state management." alt="" coords="244,57,359,85"/>
+<area shape="poly" id="edge29_Node000000_Node000002" title=" " alt="" coords="202,56,246,64,240,64,202,62"/>
 </map>

@@ -1,0 +1,8 @@
+<map id="galaxy::components::Tag::Tag" name="galaxy::components::Tag::Tag">
+<area shape="rect" id="Node000001" title="JSON constructor." alt="" coords="5,52,158,97"/>
+<area shape="rect" id="Node000002" href="$d8/d96/classgalaxy_1_1components_1_1Tag.html#a6f8f521aef2a83f8134ebb9f66516c2b" title="Deserializes from object." alt="" coords="206,5,358,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,54,193,48,188,50,159,59"/>
+<area shape="rect" id="Node000003" href="$d6/d82/classgalaxy_1_1Serializable.html#a8820a1abf066ee1e437bb4844b39f3ac" title="Constructor." alt="" coords="208,99,356,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="158,89,195,100,190,101,158,95"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="244,97,242,89,249,80,262,74,282,72,303,74,318,83,312,83,302,80,282,77,263,79,252,84,247,90,248,100"/>
+</map>

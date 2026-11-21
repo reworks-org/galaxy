@@ -1,5 +1,5 @@
 <map id="galaxy::MouseReleased" name="galaxy::MouseReleased">
-<area shape="rect" id="Node000001" title="Contains data relating to a mouse released event." alt="" coords="5,259,173,384"/>
-<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="37,5,142,211"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,225,92,258,87,258,87,225"/>
+<area shape="rect" id="Node000001" title="Contains data relating to a mouse released event." alt="" coords="5,282,170,421"/>
+<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="36,5,140,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,247,90,283,85,282,87,252"/>
 </map>

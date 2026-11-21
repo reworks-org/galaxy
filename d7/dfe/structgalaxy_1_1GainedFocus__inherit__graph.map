@@ -1,5 +1,5 @@
 <map id="galaxy::GainedFocus" name="galaxy::GainedFocus">
-<area shape="rect" id="Node000001" title="POD tag to allow a function to accept a dispatched focus gained event." alt="" coords="5,259,153,324"/>
-<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="27,5,132,211"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,224,82,259,77,259,77,224"/>
+<area shape="rect" id="Node000001" title="POD tag to allow a function to accept a dispatched focus gained event." alt="" coords="5,282,150,354"/>
+<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="26,5,130,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,246,80,283,75,281,76,251"/>
 </map>

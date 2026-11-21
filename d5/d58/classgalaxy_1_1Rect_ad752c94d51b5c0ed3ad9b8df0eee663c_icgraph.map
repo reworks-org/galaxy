@@ -1,7 +1,7 @@
 <map id="galaxy::Rect::get_bottom" name="galaxy::Rect::get_bottom">
-<area shape="rect" id="Node000001" title="Get bottom left corner." alt="" coords="228,31,413,56"/>
-<area shape="rect" id="Node000002" href="$d5/d58/classgalaxy_1_1Rect.html#a79a80e66d69857b1e42f6d20fb8ca782" title="Does the rectangle contain another rectangle." alt="" coords="10,5,175,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,34,175,30,176,25,214,29"/>
-<area shape="rect" id="Node000003" href="$d5/d58/classgalaxy_1_1Rect.html#a0850694437a41e6220f0e5c48ead332b" title="Do two rectangles intersect." alt="" coords="5,55,180,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="215,57,180,61,180,56,214,52"/>
+<area shape="rect" id="Node000001" title="Get bottom left corner." alt="" coords="227,32,411,60"/>
+<area shape="rect" id="Node000002" href="$d5/d58/classgalaxy_1_1Rect.html#a79a80e66d69857b1e42f6d20fb8ca782" title="Does the rectangle contain another rectangle." alt="" coords="10,5,174,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,34,175,32,175,26,214,33"/>
+<area shape="rect" id="Node000003" href="$d5/d58/classgalaxy_1_1Rect.html#a0850694437a41e6220f0e5c48ead332b" title="Do two rectangles intersect." alt="" coords="5,57,179,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,58,179,64,179,59,214,58"/>
 </map>

@@ -1,5 +1,5 @@
 <map id="galaxy::Cache::clear" name="galaxy::Cache::clear">
-<area shape="rect" id="Node000001" title="Destroy all data in cache." alt="" coords="225,5,379,31"/>
-<area shape="rect" id="Node000002" href="$d1/d4d/classgalaxy_1_1Cache.html#ace32ff28ae9db099557e1f59b396334f" title="Destructor." alt="" coords="5,5,177,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,21,177,21,177,15,211,15"/>
+<area shape="rect" id="Node000001" title="Destroy all data in cache." alt="" coords="225,5,377,33"/>
+<area shape="rect" id="Node000002" href="$d1/d4d/classgalaxy_1_1Cache.html#ace32ff28ae9db099557e1f59b396334f" title="Destructor." alt="" coords="5,5,177,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,19,177,22,177,17,212,19"/>
 </map>

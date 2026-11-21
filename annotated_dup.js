@@ -1,6 +1,13 @@
 var annotated_dup =
 [
     [ "galaxy", "d0/d46/namespacegalaxy.html", [
+      [ "components", "d3/db5/namespacegalaxy_1_1components.html", [
+        [ "Tag", "d8/d96/classgalaxy_1_1components_1_1Tag.html", "d8/d96/classgalaxy_1_1components_1_1Tag" ]
+      ] ],
+      [ "flags", "df/d31/namespacegalaxy_1_1flags.html", [
+        [ "Disabled", "d3/d72/classgalaxy_1_1flags_1_1Disabled.html", "d3/d72/classgalaxy_1_1flags_1_1Disabled" ],
+        [ "DontSerialize", "dd/d48/classgalaxy_1_1flags_1_1DontSerialize.html", "dd/d48/classgalaxy_1_1flags_1_1DontSerialize" ]
+      ] ],
       [ "math", "d1/d92/namespacegalaxy_1_1math.html", [
         [ "fnv_1a_params", "d3/da5/structgalaxy_1_1math_1_1fnv__1a__params.html", null ],
         [ "fnv_1a_params&lt; std::uint32_t &gt;", "da/d2b/structgalaxy_1_1math_1_1fnv__1a__params_3_01std_1_1uint32__t_01_4.html", "da/d2b/structgalaxy_1_1math_1_1fnv__1a__params_3_01std_1_1uint32__t_01_4" ],

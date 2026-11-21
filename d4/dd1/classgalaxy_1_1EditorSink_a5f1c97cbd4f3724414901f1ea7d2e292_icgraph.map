@@ -1,4 +1,4 @@
 <map id="galaxy::EditorSink::EditorSink" name="galaxy::EditorSink::EditorSink">
-<area shape="rect" id="Node000001" title="Constructor." alt="" coords="5,29,144,69"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="97,17,89,11,75,8,62,10,54,14,51,20,53,29,48,29,46,20,50,11,60,5,75,3,92,6,101,13"/>
+<area shape="rect" id="Node000001" title="Constructor." alt="" coords="5,29,144,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="95,14,88,10,74,8,62,10,55,14,51,20,52,29,47,28,46,19,51,11,60,5,75,3,90,5,100,14"/>
 </map>

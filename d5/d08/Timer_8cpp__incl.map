@@ -1,16 +1,16 @@
 <map id="galaxy/src/galaxy/time/Timer.cpp" name="galaxy/src/galaxy/time/Timer.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="279,5,450,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,156,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="297,48,136,92,134,87,296,43"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="181,93,354,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="343,48,294,87,291,82,339,43"/>
-<area shape="rect" id="Node000004" href="$d3/d4b/Async_8hpp.html" title=" " alt="" coords="379,93,548,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="390,43,439,82,436,87,387,48"/>
-<area shape="rect" id="Node000007" href="$d8/dbf/Timer_8hpp.html" title=" " alt="" coords="572,93,659,119"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="425,43,566,87,565,92,424,48"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="430,167,497,192"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="466,119,466,153,461,153,461,119"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="553,167,614,192"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="484,116,553,157,550,162,481,121"/>
-<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="612,120,596,155,592,153,608,118"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="278,5,448,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,156,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="287,53,141,96,139,91,290,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="180,98,352,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="340,49,294,90,291,86,335,52"/>
+<area shape="rect" id="Node000004" href="$d3/d4b/Async_8hpp.html" title=" " alt="" coords="376,98,545,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="389,48,436,88,431,88,388,53"/>
+<area shape="rect" id="Node000007" href="$d8/dbf/Timer_8hpp.html" title=" " alt="" coords="569,98,656,126"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="430,48,561,92,556,93,429,53"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="428,174,493,201"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="462,124,463,160,458,156,459,128"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="549,174,609,201"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="482,124,548,166,543,165,481,129"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="609,125,593,162,590,157,604,128"/>
 </map>

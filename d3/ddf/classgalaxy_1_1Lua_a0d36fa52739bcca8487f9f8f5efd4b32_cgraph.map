@@ -1,69 +1,69 @@
 <map id="galaxy::Lua::inject_time" name="galaxy::Lua::inject_time">
-<area shape="rect" id="Node000001" title="Register galaxy time support functions into Lua." alt="" coords="5,801,183,827"/>
-<area shape="rect" id="Node000002" href="$d2/d2f/namespacegalaxy_1_1time.html#a45f371ce0529274de59620842902df1e" title="Delay the current thread for x time." alt="" coords="244,29,391,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,801,101,664,123,442,141,324,164,216,193,126,210,91,229,64,232,61,236,65,233,68,214,93,198,128,169,217,146,325,128,443,107,664,99,801"/>
-<area shape="rect" id="Node000003" href="$d2/d2f/namespacegalaxy_1_1time.html#ab56d88ffe18246f10ff8c110d1c64a53" title="Set galaxy delta time." alt="" coords="255,103,379,128"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="94,801,105,677,130,481,148,377,170,281,197,201,212,170,229,146,244,133,247,137,233,149,217,172,202,203,176,282,153,378,135,482,110,678,99,801"/>
-<area shape="rect" id="Node000004" href="$d4/d22/classgalaxy_1_1Stopwatch.html#ad2b70418244dd518094371fa1be1f18e" title="Time passed in milliseconds." alt="" coords="481,161,631,201"/>
-<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="93,801,103,683,125,496,143,399,166,309,194,237,211,209,229,189,256,171,285,158,317,150,349,146,414,146,473,155,472,160,413,152,349,151,318,155,287,163,258,176,232,193,215,212,199,239,171,311,149,400,131,497,108,684,99,802"/>
-<area shape="rect" id="Node000005" href="$d2/d2f/namespacegalaxy_1_1time.html#a046911c2ac18fbfa890f38c3cc1a3205" title="Converts milliseconds to nanoseconds." alt="" coords="231,343,404,368"/>
-<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="93,801,98,730,116,620,133,558,157,496,188,437,229,385,246,372,249,376,233,389,193,440,162,498,138,560,121,621,103,731,98,801"/>
-<area shape="rect" id="Node000006" href="$d2/d2f/namespacegalaxy_1_1time.html#ac2912cac7c23670337aa8fbff785ab0d" title="Current local time." alt="" coords="487,435,625,460"/>
-<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="92,801,95,732,101,683,112,629,129,573,153,518,186,469,229,429,263,411,300,400,339,396,378,397,452,409,512,427,511,432,451,414,377,402,339,401,301,405,265,416,232,433,190,473,158,521,134,574,117,630,107,684,101,733,98,801"/>
-<area shape="rect" id="Node000007" href="$d2/d2f/namespacegalaxy_1_1time.html#a93e4339ea44bb79414856c84159424cf" title="Converts nanoseconds to milliseconds." alt="" coords="231,556,404,581"/>
-<area shape="poly" id="edge10_Node000001_Node000007" title=" " alt="" coords="97,800,112,760,139,703,178,643,202,615,229,591,237,585,240,590,232,595,206,618,182,646,144,705,117,762,102,802"/>
-<area shape="rect" id="Node000008" href="$d2/d2f/namespacegalaxy_1_1time.html#ae00a01c50a6bdeda44d68e3c290fafd3" title="Converts nanoseconds to seconds." alt="" coords="237,629,397,655"/>
-<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="101,799,150,735,187,696,229,664,241,658,243,662,232,668,190,700,154,738,106,803"/>
-<area shape="rect" id="Node000009" href="$d2/d2f/namespacegalaxy_1_1time.html#aaae24fb393e7ea106fba7eecbeb7f328" title="Converts nanoseconds to microseconds." alt="" coords="233,703,401,728"/>
-<area shape="poly" id="edge14_Node000001_Node000009" title=" " alt="" coords="114,799,166,769,230,738,253,730,255,735,232,743,168,774,117,803"/>
-<area shape="rect" id="Node000010" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a0a032b952afcb140cd332bc4ea57cbf0" title="Pause the Stopwatch." alt="" coords="243,753,392,793"/>
-<area shape="poly" id="edge16_Node000001_Node000010" title=" " alt="" coords="163,799,229,786,230,792,164,804"/>
-<area shape="rect" id="Node000011" href="$d0/d7b/classgalaxy_1_1Timer.html#a50f0d64fd708111eb62d9b489da845d5" title="Pause the timer." alt="" coords="238,841,397,867"/>
-<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="166,824,233,836,232,841,165,829"/>
-<area shape="rect" id="Node000012" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a81bcdc1a7aa0685dc7cc29829cdaf214" title="Is the Stopwatch paused?" alt="" coords="243,891,392,931"/>
-<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="122,824,232,876,251,884,249,889,230,880,120,829"/>
-<area shape="rect" id="Node000013" href="$d0/d7b/classgalaxy_1_1Timer.html#a7e522ba4bf8f337309f6e1bc214e5633" title="Is the timer paused?" alt="" coords="234,956,401,981"/>
-<area shape="poly" id="edge20_Node000001_Node000013" title=" " alt="" coords="107,825,157,881,192,913,232,941,248,949,245,953,229,946,189,917,153,885,103,828"/>
-<area shape="rect" id="Node000014" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a7e03d3166670edad50f5693c377a8da8" title="Make function repeat itself instead of running once." alt="" coords="243,1030,392,1070"/>
-<area shape="poly" id="edge21_Node000001_Node000014" title=" " alt="" coords="105,825,155,899,191,946,232,991,271,1020,268,1025,229,995,187,950,150,903,101,828"/>
-<area shape="rect" id="Node000015" href="$d2/d2f/namespacegalaxy_1_1time.html#a65138001a1cd0e8311c60d631b1ed7d4" title="Converts seconds to nanoseconds." alt="" coords="237,1119,397,1144"/>
-<area shape="poly" id="edge23_Node000001_Node000015" title=" " alt="" coords="101,826,116,872,143,938,182,1012,206,1048,233,1080,252,1097,274,1110,271,1115,249,1101,229,1084,201,1051,177,1015,138,941,111,874,96,828"/>
-<area shape="rect" id="Node000016" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a210374bce91d24678f7a80a95d0d2532" title="Start Stopwatch." alt="" coords="243,1169,392,1209"/>
-<area shape="poly" id="edge25_Node000001_Node000016" title=" " alt="" coords="99,826,109,885,131,972,149,1020,171,1068,199,1113,233,1153,239,1159,235,1163,229,1157,195,1116,166,1071,144,1022,126,973,104,886,94,827"/>
-<area shape="rect" id="Node000017" href="$d0/d7b/classgalaxy_1_1Timer.html#a5651cbe143bfe10f3060b2c08683a46e" title="Start timer." alt="" coords="243,1233,392,1259"/>
-<area shape="poly" id="edge26_Node000001_Node000017" title=" " alt="" coords="98,827,103,895,122,1001,138,1059,162,1117,193,1171,233,1219,239,1224,235,1228,229,1223,189,1174,157,1119,133,1061,116,1002,98,896,93,827"/>
-<area shape="rect" id="Node000018" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a0449a10e0a78d1413305b2ddc86bde9a" title="Stop Stopwatch." alt="" coords="467,253,645,279"/>
-<area shape="poly" id="edge27_Node000001_Node000018" title=" " alt="" coords="94,801,108,702,135,552,153,473,175,401,200,343,214,320,229,304,245,294,267,286,323,274,388,267,453,264,454,269,389,272,324,279,268,291,247,299,232,308,218,324,205,345,180,403,158,474,140,553,113,703,99,801"/>
-<area shape="rect" id="Node000019" href="$d0/d7b/classgalaxy_1_1Timer.html#a02332d07fa9c6a5b4752b7c00a635b63" title="Stop timer." alt="" coords="244,1283,391,1308"/>
-<area shape="poly" id="edge28_Node000001_Node000019" title=" " alt="" coords="98,827,100,903,105,959,115,1022,132,1088,156,1154,189,1216,233,1269,237,1273,233,1277,229,1273,184,1219,151,1156,127,1090,110,1023,100,959,94,903,92,827"/>
-<area shape="rect" id="Node000021" href="$d4/d22/classgalaxy_1_1Stopwatch.html#af13ca67e10c4cc05793186448e6ca952" title="Is the Stopwatch finished?" alt="" coords="243,1333,392,1373"/>
-<area shape="poly" id="edge31_Node000001_Node000021" title=" " alt="" coords="97,827,98,909,103,970,113,1040,129,1113,153,1187,187,1257,208,1289,233,1319,236,1322,232,1326,229,1322,204,1292,183,1260,148,1189,124,1115,108,1041,98,971,93,909,92,827"/>
-<area shape="rect" id="Node000022" href="$d0/d7b/classgalaxy_1_1Timer.html#abf8466c070a07ffba25abac3354fa944" title="Is the timer finished?" alt="" coords="232,1397,403,1423"/>
-<area shape="poly" id="edge32_Node000001_Node000022" title=" " alt="" coords="99,826,112,934,139,1102,157,1190,179,1271,204,1338,218,1364,233,1383,238,1388,235,1392,229,1386,214,1367,200,1340,174,1273,152,1191,134,1103,107,935,94,827"/>
-<area shape="rect" id="Node000023" href="$d2/d2f/namespacegalaxy_1_1time.html#aebedc9a10397936471d9247289126577" title="Time since epoch." alt="" coords="247,467,388,507"/>
-<area shape="poly" id="edge33_Node000001_Node000023" title=" " alt="" coords="95,800,107,748,132,673,149,632,171,590,198,552,229,517,234,513,237,517,233,521,202,555,176,593,154,634,137,675,112,750,100,801"/>
-<area shape="rect" id="Node000024" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a14bf40363e1867dd4bb7ae406c8b3175" title="Resume the Stopwatch." alt="" coords="243,1447,392,1487"/>
-<area shape="poly" id="edge36_Node000001_Node000024" title=" " alt="" coords="99,827,111,942,138,1124,156,1221,178,1310,204,1384,218,1412,233,1434,236,1437,232,1440,229,1437,213,1415,199,1386,173,1311,151,1222,132,1125,106,942,94,827"/>
-<area shape="rect" id="Node000025" href="$d4/d22/classgalaxy_1_1Stopwatch.html#ab717006f1300315a7ccbcaf874b429ee" title="Call this if you want to trigger the callback after delay has passed." alt="" coords="243,203,392,243"/>
-<area shape="poly" id="edge37_Node000001_Node000025" title=" " alt="" coords="94,801,109,698,138,536,156,451,178,372,202,306,229,260,240,249,244,253,233,264,207,308,183,374,162,452,143,537,114,698,100,802"/>
-<area shape="rect" id="Node000026" href="$d2/d2f/namespacegalaxy_1_1time.html#a6f5a173e86eb5661f15a9ee792077272" title="Converts microseconds to nanoseconds." alt="" coords="233,1536,401,1561"/>
-<area shape="poly" id="edge40_Node000001_Node000026" title=" " alt="" coords="99,827,112,951,138,1151,157,1258,179,1357,204,1440,218,1473,233,1498,249,1515,269,1528,266,1532,246,1519,229,1501,213,1475,199,1442,173,1358,151,1259,133,1152,106,952,94,827"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="281,31,273,21,277,11,292,5,317,3,348,6,360,15,357,20,346,11,317,8,294,10,281,15,279,20,285,28"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="281,104,273,94,277,84,292,78,317,76,348,80,360,89,357,93,346,85,317,81,294,83,281,88,279,94,285,101"/>
-<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="281,344,273,334,277,324,292,318,317,316,348,320,360,329,357,333,346,325,317,321,294,323,281,328,279,334,285,341"/>
-<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="517,436,509,426,513,416,529,410,556,408,589,412,602,421,599,426,587,417,556,413,531,415,517,420,514,426,521,433"/>
-<area shape="poly" id="edge11_Node000007_Node000007" title=" " alt="" coords="281,558,273,548,277,538,292,532,317,529,348,533,360,542,357,546,346,538,317,535,294,537,281,542,279,547,285,554"/>
-<area shape="poly" id="edge13_Node000008_Node000008" title=" " alt="" coords="281,631,273,621,277,611,292,605,317,603,348,606,360,615,357,620,346,611,317,608,294,610,281,615,279,620,285,628"/>
-<area shape="poly" id="edge15_Node000009_Node000009" title=" " alt="" coords="281,704,273,694,277,684,292,678,317,676,348,680,360,689,357,693,346,685,317,681,294,683,281,688,279,694,285,701"/>
-<area shape="poly" id="edge18_Node000011_Node000011" title=" " alt="" coords="281,843,273,833,277,823,292,817,317,815,348,818,360,827,357,832,346,823,317,820,294,822,281,827,279,832,285,840"/>
-<area shape="poly" id="edge22_Node000014_Node000014" title=" " alt="" coords="276,1030,273,1020,280,1011,295,1005,317,1003,343,1006,357,1014,355,1018,342,1011,317,1009,296,1011,283,1015,279,1021,281,1029"/>
-<area shape="poly" id="edge24_Node000015_Node000015" title=" " alt="" coords="281,1120,273,1110,277,1100,292,1094,317,1092,348,1096,360,1105,357,1109,346,1101,317,1097,294,1099,281,1104,279,1110,285,1117"/>
-<area shape="rect" id="Node000020" href="$d0/d7f/namespacegalaxy_1_1async.html#a93a939037e97468ef4e93924f7ccdb4b" title="Check if an async thread has finished or not." alt="" coords="452,1283,660,1308"/>
-<area shape="poly" id="edge29_Node000019_Node000020" title=" " alt="" coords="391,1293,438,1293,438,1298,391,1298"/>
-<area shape="poly" id="edge30_Node000020_Node000020" title=" " alt="" coords="517,1284,509,1274,513,1264,529,1258,556,1256,589,1260,602,1269,599,1274,587,1265,556,1261,531,1263,517,1268,514,1274,521,1281"/>
-<area shape="poly" id="edge34_Node000023_Node000006" title=" " alt="" coords="388,473,473,459,474,464,389,478"/>
-<area shape="poly" id="edge35_Node000023_Node000023" title=" " alt="" coords="276,468,273,458,280,448,295,443,317,441,343,444,357,451,355,456,342,449,317,446,296,448,283,453,279,459,281,466"/>
-<area shape="poly" id="edge38_Node000025_Node000004" title=" " alt="" coords="392,207,467,194,468,199,393,213"/>
-<area shape="poly" id="edge39_Node000025_Node000018" title=" " alt="" coords="393,234,472,248,471,254,392,239"/>
-<area shape="poly" id="edge41_Node000026_Node000026" title=" " alt="" coords="281,1538,273,1528,277,1518,292,1512,317,1509,348,1513,360,1522,357,1526,346,1518,317,1515,294,1517,281,1522,279,1527,285,1534"/>
+<area shape="rect" id="Node000001" title="Register galaxy time support functions into Lua." alt="" coords="5,824,182,852"/>
+<area shape="rect" id="Node000002" href="$d2/d2f/namespacegalaxy_1_1time.html#a45f371ce0529274de59620842902df1e" title="Delay the current thread for x time." alt="" coords="243,29,389,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,824,101,683,122,456,140,335,163,224,192,132,209,96,228,68,234,64,232,69,232,72,213,98,197,133,168,225,145,336,128,456,106,683,98,824"/>
+<area shape="rect" id="Node000003" href="$d2/d2f/namespacegalaxy_1_1time.html#ab56d88ffe18246f10ff8c110d1c64a53" title="Set galaxy delta time." alt="" coords="254,105,378,133"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="93,823,104,696,128,494,146,387,169,289,196,206,211,174,228,149,242,139,240,143,232,153,216,177,201,208,174,290,152,388,134,495,109,697,98,824"/>
+<area shape="rect" id="Node000004" href="$d4/d22/classgalaxy_1_1Stopwatch.html#ad2b70418244dd518094371fa1be1f18e" title="Time passed in milliseconds." alt="" coords="480,178,628,223"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="93,823,101,700,123,508,141,407,164,315,192,241,209,213,228,193,255,175,286,163,318,156,350,154,416,158,476,172,472,175,415,164,350,159,318,162,287,168,258,180,231,197,213,217,197,244,169,317,146,408,128,508,107,701,98,824"/>
+<area shape="rect" id="Node000005" href="$d2/d2f/namespacegalaxy_1_1time.html#a046911c2ac18fbfa890f38c3cc1a3205" title="Converts milliseconds to nanoseconds." alt="" coords="230,351,402,378"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="92,823,97,749,114,635,131,572,155,508,187,448,228,395,243,384,240,389,232,398,191,451,160,511,136,573,120,636,102,750,98,824"/>
+<area shape="rect" id="Node000006" href="$d2/d2f/namespacegalaxy_1_1time.html#ac2912cac7c23670337aa8fbff785ab0d" title="Current local time." alt="" coords="485,444,622,472"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="92,823,94,752,99,701,110,645,126,587,151,530,184,480,205,458,228,438,261,420,297,409,334,405,372,406,445,417,507,437,502,439,444,423,372,411,335,410,298,415,263,425,231,443,208,462,188,483,155,533,131,588,115,646,105,702,99,752,97,824"/>
+<area shape="rect" id="Node000007" href="$d2/d2f/namespacegalaxy_1_1time.html#a93e4339ea44bb79414856c84159424cf" title="Converts nanoseconds to milliseconds." alt="" coords="230,569,402,597"/>
+<area shape="poly" id="edge10_Node000001_Node000007" title=" " alt="" coords="97,823,112,781,139,723,177,661,201,633,228,608,238,602,235,607,231,612,205,636,181,664,143,725,117,783,102,824"/>
+<area shape="rect" id="Node000008" href="$d2/d2f/namespacegalaxy_1_1time.html#ae00a01c50a6bdeda44d68e3c290fafd3" title="Converts nanoseconds to seconds." alt="" coords="236,645,396,673"/>
+<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="101,822,150,756,186,717,228,684,242,678,239,682,231,688,190,721,154,759,106,824"/>
+<area shape="rect" id="Node000009" href="$d2/d2f/namespacegalaxy_1_1time.html#aaae24fb393e7ea106fba7eecbeb7f328" title="Converts nanoseconds to microseconds." alt="" coords="232,721,400,749"/>
+<area shape="poly" id="edge14_Node000001_Node000009" title=" " alt="" coords="114,822,166,790,229,758,247,752,244,756,231,763,168,795,119,825"/>
+<area shape="rect" id="Node000010" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a0a032b952afcb140cd332bc4ea57cbf0" title="Pause the Stopwatch." alt="" coords="242,773,390,818"/>
+<area shape="poly" id="edge16_Node000001_Node000010" title=" " alt="" coords="167,821,228,810,225,814,171,825"/>
+<area shape="rect" id="Node000011" href="$d0/d7b/classgalaxy_1_1Timer.html#a50f0d64fd708111eb62d9b489da845d5" title="Pause the timer." alt="" coords="237,865,394,893"/>
+<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="170,850,225,860,221,863,173,855"/>
+<area shape="rect" id="Node000012" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a81bcdc1a7aa0685dc7cc29829cdaf214" title="Is the Stopwatch paused?" alt="" coords="242,917,390,962"/>
+<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="122,850,231,902,245,909,241,912,229,907,123,855"/>
+<area shape="rect" id="Node000013" href="$d0/d7b/classgalaxy_1_1Timer.html#a7e522ba4bf8f337309f6e1bc214e5633" title="Is the timer paused?" alt="" coords="233,985,398,1013"/>
+<area shape="poly" id="edge20_Node000001_Node000013" title=" " alt="" coords="104,849,156,909,191,943,231,972,241,978,236,980,228,976,188,947,152,913,106,855"/>
+<area shape="rect" id="Node000014" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a7e03d3166670edad50f5693c377a8da8" title="Make function repeat itself instead of running once." alt="" coords="242,1061,390,1106"/>
+<area shape="poly" id="edge21_Node000001_Node000014" title=" " alt="" coords="103,850,154,928,190,977,232,1023,266,1051,261,1053,228,1026,186,980,150,931,103,855"/>
+<area shape="rect" id="Node000015" href="$d2/d2f/namespacegalaxy_1_1time.html#a65138001a1cd0e8311c60d631b1ed7d4" title="Converts seconds to nanoseconds." alt="" coords="236,1153,396,1181"/>
+<area shape="poly" id="edge23_Node000001_Node000015" title=" " alt="" coords="98,849,115,899,142,969,180,1046,204,1082,232,1116,269,1145,264,1146,228,1120,200,1086,176,1048,137,971,110,901,99,854"/>
+<area shape="rect" id="Node000016" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a210374bce91d24678f7a80a95d0d2532" title="Start Stopwatch." alt="" coords="242,1205,390,1250"/>
+<area shape="poly" id="edge25_Node000001_Node000016" title=" " alt="" coords="96,849,108,913,130,1003,147,1053,170,1102,198,1149,232,1191,235,1195,230,1195,228,1194,193,1152,165,1105,142,1055,125,1004,103,914,96,855"/>
+<area shape="rect" id="Node000017" href="$d0/d7b/classgalaxy_1_1Timer.html#a5651cbe143bfe10f3060b2c08683a46e" title="Start timer." alt="" coords="242,1273,390,1301"/>
+<area shape="poly" id="edge26_Node000001_Node000017" title=" " alt="" coords="95,850,102,924,108,976,119,1034,136,1094,160,1155,191,1211,232,1260,235,1264,230,1265,228,1264,187,1214,155,1157,131,1096,114,1035,103,977,97,925,95,855"/>
+<area shape="rect" id="Node000018" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a0449a10e0a78d1413305b2ddc86bde9a" title="Stop Stopwatch." alt="" coords="466,276,642,304"/>
+<area shape="poly" id="edge27_Node000001_Node000018" title=" " alt="" coords="94,823,106,721,133,566,151,485,173,412,198,352,213,330,228,313,255,294,286,281,318,271,351,266,416,264,478,271,473,274,416,269,351,271,319,276,287,286,258,299,231,317,217,333,203,355,178,414,156,487,138,567,112,722,99,824"/>
+<area shape="rect" id="Node000019" href="$d0/d7b/classgalaxy_1_1Timer.html#a02332d07fa9c6a5b4752b7c00a635b63" title="Stop timer." alt="" coords="243,1325,389,1353"/>
+<area shape="poly" id="edge28_Node000001_Node000019" title=" " alt="" coords="95,850,99,932,104,989,114,1054,130,1123,154,1191,188,1254,232,1311,237,1316,231,1317,228,1314,183,1257,150,1193,125,1124,109,1055,99,990,93,932,94,855"/>
+<area shape="rect" id="Node000021" href="$d4/d22/classgalaxy_1_1Stopwatch.html#af13ca67e10c4cc05793186448e6ca952" title="Is the Stopwatch finished?" alt="" coords="242,1377,390,1422"/>
+<area shape="poly" id="edge31_Node000001_Node000021" title=" " alt="" coords="94,849,97,938,102,1001,111,1073,127,1149,152,1225,186,1298,207,1332,232,1363,234,1367,229,1367,228,1366,203,1335,181,1301,147,1227,122,1150,106,1074,97,1002,92,938,94,855"/>
+<area shape="rect" id="Node000022" href="$d0/d7b/classgalaxy_1_1Timer.html#abf8466c070a07ffba25abac3354fa944" title="Is the timer finished?" alt="" coords="231,1445,401,1473"/>
+<area shape="poly" id="edge32_Node000001_Node000022" title=" " alt="" coords="96,850,111,965,137,1140,155,1232,177,1316,203,1386,217,1412,232,1432,234,1436,229,1436,228,1436,212,1415,198,1388,172,1318,150,1233,132,1141,106,966,96,855"/>
+<area shape="rect" id="Node000023" href="$d2/d2f/namespacegalaxy_1_1time.html#aebedc9a10397936471d9247289126577" title="Time since epoch." alt="" coords="246,477,386,522"/>
+<area shape="poly" id="edge33_Node000001_Node000023" title=" " alt="" coords="95,823,107,770,131,692,149,650,170,608,197,568,228,532,235,528,232,533,232,536,201,571,175,610,153,652,136,694,112,771,100,824"/>
+<area shape="rect" id="Node000024" href="$d4/d22/classgalaxy_1_1Stopwatch.html#a14bf40363e1867dd4bb7ae406c8b3175" title="Resume the Stopwatch." alt="" coords="242,1497,390,1542"/>
+<area shape="poly" id="edge36_Node000001_Node000024" title=" " alt="" coords="96,850,111,973,136,1162,155,1262,177,1354,202,1431,217,1460,232,1483,234,1487,229,1486,228,1486,212,1463,197,1433,171,1356,149,1263,131,1163,105,973,96,855"/>
+<area shape="rect" id="Node000025" href="$d4/d22/classgalaxy_1_1Stopwatch.html#ab717006f1300315a7ccbcaf874b429ee" title="Call this if you want to trigger the callback after delay has passed." alt="" coords="242,208,390,252"/>
+<area shape="poly" id="edge37_Node000001_Node000025" title=" " alt="" coords="94,823,109,717,137,552,156,465,177,384,201,317,228,270,240,259,238,264,232,273,206,319,182,385,161,466,142,553,114,717,99,824"/>
+<area shape="rect" id="Node000026" href="$d2/d2f/namespacegalaxy_1_1time.html#a6f5a173e86eb5661f15a9ee792077272" title="Converts microseconds to nanoseconds." alt="" coords="232,1589,400,1617"/>
+<area shape="poly" id="edge40_Node000001_Node000026" title=" " alt="" coords="96,849,110,982,136,1191,155,1302,177,1405,202,1492,217,1526,232,1552,246,1567,264,1582,259,1581,242,1571,228,1555,212,1528,197,1494,171,1407,149,1303,131,1192,105,983,96,854"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="277,29,272,20,276,11,291,5,316,3,342,5,357,13,353,15,341,10,316,8,293,10,280,15,277,20,283,28"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="277,105,272,96,276,87,291,81,316,79,342,81,357,89,353,91,341,86,316,84,293,86,280,91,277,96,283,104"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="277,351,272,342,276,332,291,326,316,324,342,327,357,334,353,337,341,332,316,329,293,331,280,336,277,341,283,350"/>
+<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="513,444,506,435,512,425,528,419,554,417,582,420,598,428,593,430,580,425,554,423,529,425,515,429,512,435,518,443"/>
+<area shape="poly" id="edge11_Node000007_Node000007" title=" " alt="" coords="277,569,272,560,276,551,291,545,316,543,342,545,357,553,353,555,341,550,316,548,293,550,280,555,277,560,283,568"/>
+<area shape="poly" id="edge13_Node000008_Node000008" title=" " alt="" coords="277,645,272,636,276,627,291,621,316,619,342,621,357,629,353,631,341,626,316,624,293,626,280,631,277,636,283,644"/>
+<area shape="poly" id="edge15_Node000009_Node000009" title=" " alt="" coords="277,721,272,712,276,703,291,697,316,695,342,697,357,705,353,707,341,702,316,700,293,702,280,707,277,712,283,720"/>
+<area shape="poly" id="edge18_Node000011_Node000011" title=" " alt="" coords="277,865,272,856,276,847,291,841,316,839,342,841,357,849,352,851,341,846,316,844,293,846,280,851,277,856,283,864"/>
+<area shape="poly" id="edge22_Node000014_Node000014" title=" " alt="" coords="273,1060,272,1051,279,1042,294,1036,316,1034,340,1037,356,1045,351,1046,339,1042,316,1039,295,1041,282,1046,277,1052,279,1061"/>
+<area shape="poly" id="edge24_Node000015_Node000015" title=" " alt="" coords="277,1153,272,1144,276,1135,291,1129,316,1127,342,1129,358,1137,352,1139,341,1134,316,1132,293,1134,280,1139,277,1144,283,1153"/>
+<area shape="rect" id="Node000020" href="$d0/d7f/namespacegalaxy_1_1async.html#a93a939037e97468ef4e93924f7ccdb4b" title="Check if an async thread has finished or not." alt="" coords="450,1325,657,1353"/>
+<area shape="poly" id="edge29_Node000019_Node000020" title=" " alt="" coords="389,1337,437,1338,432,1340,390,1342"/>
+<area shape="poly" id="edge30_Node000020_Node000020" title=" " alt="" coords="513,1324,506,1316,512,1307,528,1301,554,1299,582,1301,598,1310,593,1310,580,1306,554,1304,529,1306,515,1311,512,1316,518,1325"/>
+<area shape="poly" id="edge34_Node000023_Node000006" title=" " alt="" coords="385,485,472,471,468,474,388,489"/>
+<area shape="poly" id="edge35_Node000023_Node000023" title=" " alt="" coords="273,476,272,467,279,458,294,452,316,450,340,453,356,461,351,463,339,458,316,455,295,457,282,462,277,468,279,476"/>
+<area shape="poly" id="edge38_Node000025_Node000004" title=" " alt="" coords="389,219,466,210,462,213,392,223"/>
+<area shape="poly" id="edge39_Node000025_Node000018" title=" " alt="" coords="389,246,483,270,479,273,391,251"/>
+<area shape="poly" id="edge41_Node000026_Node000026" title=" " alt="" coords="278,1588,272,1580,276,1571,291,1565,316,1563,342,1565,358,1574,352,1574,341,1570,316,1568,293,1570,280,1575,277,1580,282,1590"/>
 </map>

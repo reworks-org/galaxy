@@ -1,9 +1,9 @@
 <map id="galaxy/src/galaxy/platform/Subprocess.hpp" name="galaxy/src/galaxy/platform/Subprocess.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="33,5,231,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,59,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,48,59,87,56,82,106,43"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="83,93,181,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="135,46,135,79,129,79,129,46"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="205,93,358,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="169,43,248,84,246,89,167,48"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="32,5,228,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,58,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,49,61,90,57,86,102,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="82,98,178,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="132,48,133,83,128,81,128,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="202,98,354,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="170,48,244,90,238,91,169,53"/>
 </map>

@@ -1,3 +1,9 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$da/d52/classgalaxy_1_1StateMachine.html" title="A finite state machine." alt="" coords="5,5,168,45"/>
+<area shape="rect" id="Node000000" href="$d2/d42/classgalaxy_1_1Sink.html" title="A source for log messages to be recorded to." alt="" coords="5,57,106,85"/>
+<area shape="rect" id="Node000001" href="$d9/d14/classgalaxy_1_1ConsoleSink.html" title="Logs a message to the console." alt="" coords="154,5,306,33"/>
+<area shape="poly" id="edge25_Node000000_Node000001" title=" " alt="" coords="118,50,183,32,179,35,120,55"/>
+<area shape="rect" id="Node000002" href="$d4/dd1/classgalaxy_1_1EditorSink.html" title="Sink to display log messages in overlay editor." alt="" coords="161,57,299,85"/>
+<area shape="poly" id="edge26_Node000000_Node000002" title=" " alt="" coords="121,69,163,70,158,72,122,74"/>
+<area shape="rect" id="Node000003" href="$d7/d7d/classgalaxy_1_1FileSink.html" title=" " alt="" coords="168,109,292,137"/>
+<area shape="poly" id="edge27_Node000000_Node000003" title=" " alt="" coords="119,87,183,108,178,110,119,93"/>
 </map>

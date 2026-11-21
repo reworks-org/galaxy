@@ -1,6 +1,6 @@
 <map id="galaxy::Popup::draw" name="galaxy::Popup::draw">
-<area shape="rect" id="Node000001" title="Show popup." alt="" coords="5,37,159,62"/>
-<area shape="rect" id="Node000002" href="$d3/dd9/namespacegalaxy_1_1ui.html#a7ff5e05d5cf8281ac3a5fd5805dec67e" title="Make sure the next window opened is centered on the monitor." alt="" coords="207,29,385,69"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,47,193,47,193,52,159,52"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="256,30,254,20,260,10,274,5,296,3,321,6,335,13,332,18,319,11,296,8,276,10,263,15,259,21,261,28"/>
+<area shape="rect" id="Node000001" title="Show popup." alt="" coords="5,38,158,66"/>
+<area shape="rect" id="Node000002" href="$d3/dd9/namespacegalaxy_1_1ui.html#a7ff5e05d5cf8281ac3a5fd5805dec67e" title="Make sure the next window opened is centered on the monitor." alt="" coords="206,29,383,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,49,193,51,187,52,158,54"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="254,27,252,19,259,10,273,5,294,3,318,5,333,14,327,14,316,10,294,8,275,10,262,15,257,21,258,30"/>
 </map>

@@ -1,10 +1,10 @@
 <map id="galaxy::ui::imgui_notify_error" name="galaxy::ui::imgui_notify_error">
-<area shape="rect" id="Node000001" title="ImGui error notification." alt="" coords="608,29,783,69"/>
-<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="730,18,718,11,695,8,675,10,663,15,659,21,661,28,656,30,654,20,660,10,674,5,695,3,720,6,733,13"/>
-<area shape="rect" id="Node000002" href="$d8/d9f/classgalaxy_1_1ScenePanel.html#ad9400d01a0b08856fed22de24259cf77" title="Draw scene panel." alt="" coords="413,29,560,69"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="594,52,560,52,560,47,594,47"/>
-<area shape="rect" id="Node000003" href="$de/dfe/classgalaxy_1_1Editor.html#a8a9c74f6100710dcd961163a2936d7ca" title="Draw the ImGui widgets to ImGui buffers." alt="" coords="215,37,365,62"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="399,52,366,52,366,47,399,47"/>
-<area shape="rect" id="Node000004" href="$de/dfe/classgalaxy_1_1Editor.html#a504f5f864b2e39ff5eeee4467b6bb081" title="Render the editor to the screen." alt="" coords="5,37,167,62"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="201,52,167,52,167,47,201,47"/>
+<area shape="rect" id="Node000001" title="ImGui error notification." alt="" coords="606,29,780,74"/>
+<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="725,14,714,10,693,8,674,10,662,15,657,21,658,30,654,27,652,19,659,10,672,5,693,3,716,5,731,15"/>
+<area shape="rect" id="Node000002" href="$d8/d9f/classgalaxy_1_1ScenePanel.html#ad9400d01a0b08856fed22de24259cf77" title="Draw scene panel." alt="" coords="412,29,558,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="588,52,559,54,559,49,593,52"/>
+<area shape="rect" id="Node000003" href="$de/dfe/classgalaxy_1_1Editor.html#a8a9c74f6100710dcd961163a2936d7ca" title="Draw the ImGui widgets to ImGui buffers." alt="" coords="214,38,364,66"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="394,52,364,54,364,49,399,52"/>
+<area shape="rect" id="Node000004" href="$de/dfe/classgalaxy_1_1Editor.html#a504f5f864b2e39ff5eeee4467b6bb081" title="Render the editor to the screen." alt="" coords="5,38,166,66"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="196,52,166,54,166,49,201,51"/>
 </map>

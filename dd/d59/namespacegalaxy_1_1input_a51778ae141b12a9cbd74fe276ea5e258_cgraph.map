@@ -1,4 +1,4 @@
 <map id="galaxy::input::clipboard_get" name="galaxy::input::clipboard_get">
-<area shape="rect" id="Node000001" title="Get clipboard contents." alt="" coords="5,29,208,55"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="73,31,66,21,70,11,84,5,107,3,135,6,146,16,143,20,133,11,107,8,85,10,74,15,71,20,78,28"/>
+<area shape="rect" id="Node000001" title="Get clipboard contents." alt="" coords="5,29,207,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="71,28,66,20,70,11,84,5,106,3,130,5,144,14,139,14,128,10,106,8,85,10,74,15,71,20,76,29"/>
 </map>

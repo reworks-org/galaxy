@@ -1,49 +1,49 @@
 <map id="galaxy::Settings::root_dir" name="galaxy::Settings::root_dir">
-<area shape="rect" id="Node000001" title="Current root directory of application, unless it has been changed." alt="" coords="1261,220,1445,245"/>
-<area shape="rect" id="Node000002" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a803b87252d75800508ee4fa4dff433b3" title="Open a file dialog." alt="" coords="1022,83,1210,123"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1325,213,1274,175,1212,138,1185,126,1187,121,1215,133,1277,171,1328,209"/>
-<area shape="rect" id="Node000013" href="$d0/d46/namespacegalaxy.html#ad827c35fec639f2519aca49899166c21" title=" " alt="" coords="1019,260,1213,285"/>
-<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="1264,250,1192,263,1191,257,1263,245"/>
-<area shape="rect" id="Node000015" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#ab7c4aaec31a37cf0863f43997240fcff" title="Select a folder using a dialog." alt="" coords="1022,171,1210,211"/>
-<area shape="poly" id="edge20_Node000001_Node000015" title=" " alt="" coords="1266,220,1210,210,1211,205,1266,215"/>
-<area shape="rect" id="Node000016" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#af06e0fedf54483f6613997477f799169" title="Constructor." alt="" coords="1022,331,1210,371"/>
-<area shape="poly" id="edge23_Node000001_Node000016" title=" " alt="" coords="1316,254,1158,334,1156,329,1313,249"/>
-<area shape="poly" id="edge14_Node000002_Node000002" title=" " alt="" coords="1156,72,1142,65,1116,62,1093,64,1079,69,1074,75,1077,82,1072,84,1069,74,1076,64,1092,59,1116,57,1144,60,1159,67"/>
-<area shape="rect" id="Node000003" href="$d3/ddf/classgalaxy_1_1Lua.html#a964e2d87885b9b1fd5021cea3cc080ab" title="Injects VFS support into Lua." alt="" coords="797,161,956,187"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1035,130,921,164,920,159,1034,125"/>
-<area shape="rect" id="Node000004" href="$d3/ddf/classgalaxy_1_1Lua.html#a455bec072291685272d4817e5a524b8e" title="Inject everything into Lua." alt="" coords="595,156,735,181"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="783,174,735,173,735,168,783,169"/>
-<area shape="rect" id="Node000012" href="$d3/ddf/classgalaxy_1_1Lua.html#aae9d4d7a78137a94b4b3b8643fc83b96" title="Not supposed to be created." alt="" coords="601,229,728,255"/>
-<area shape="poly" id="edge12_Node000003_Node000012" title=" " alt="" coords="824,194,706,232,704,227,822,188"/>
-<area shape="rect" id="Node000005" href="$dd/d33/classgalaxy_1_1App.html#ad8b70300193be65d0ba1e29da3f001c2" title="Setup scripting module." alt="" coords="404,121,547,161"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="580,159,547,154,548,149,581,154"/>
-<area shape="rect" id="Node000011" href="$d3/ddf/classgalaxy_1_1Lua.html#afe5ee0b484dc8aeb2cb29b260d1e5ab9" title="Default destructor." alt="" coords="406,185,545,211"/>
-<area shape="poly" id="edge11_Node000004_Node000011" title=" " alt="" coords="581,184,545,190,544,185,580,179"/>
-<area shape="rect" id="Node000006" href="$dd/d33/classgalaxy_1_1App.html#a28723cb033948f652d6d92e1c27b4150" title="Default constructor." alt="" coords="225,103,356,128"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="390,132,356,127,357,122,391,126"/>
-<area shape="rect" id="Node000009" href="$dd/d33/classgalaxy_1_1App.html#ac7ce8b15c36b2501c0915d4af7f45db5" title="Move assignment operator." alt="" coords="5,153,177,179"/>
-<area shape="poly" id="edge10_Node000005_Node000009" title=" " alt="" coords="390,149,178,163,177,158,390,144"/>
-<area shape="rect" id="Node000007" href="$dd/d33/classgalaxy_1_1App.html#af894f3796d6c5a590cb8d81520437d09" title="Move constructor." alt="" coords="26,5,157,31"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="261,96,222,70,176,44,146,33,148,28,178,40,225,65,264,92"/>
-<area shape="rect" id="Node000008" href="$dd/d33/classgalaxy_1_1App.html#a0acf206b4852757b870a4a18a2151134" title="Copy constructor." alt="" coords="26,55,157,80"/>
-<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="223,102,144,83,145,77,225,97"/>
-<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="227,134,143,156,141,151,226,129"/>
-<area shape="rect" id="Node000010" href="$dd/d33/classgalaxy_1_1App.html#a40d1ecf5c7bd715ef3f17e0c2ebb1f0b" title="Copy assignment operator." alt="" coords="5,104,177,129"/>
-<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="212,119,178,119,178,113,212,113"/>
-<area shape="poly" id="edge13_Node000012_Node000012" title=" " alt="" coords="698,219,689,211,665,208,645,210,634,215,632,220,638,228,633,231,627,221,630,211,643,205,665,203,691,206,702,215"/>
-<area shape="poly" id="edge19_Node000013_Node000013" title=" " alt="" coords="1159,251,1147,242,1116,239,1091,241,1077,246,1074,251,1081,258,1077,262,1069,252,1073,242,1089,236,1116,233,1149,237,1162,247"/>
-<area shape="rect" id="Node000014" href="$d3/ddf/classgalaxy_1_1Lua.html#a6be6c0213bb0810c1785b71e4da75f01" title="Inject galaxy core services into Lua." alt="" coords="789,217,964,243"/>
-<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="1030,260,948,245,949,240,1031,255"/>
-<area shape="poly" id="edge17_Node000014_Node000004" title=" " alt="" coords="818,216,709,184,710,179,820,211"/>
-<area shape="poly" id="edge18_Node000014_Node000012" title=" " alt="" coords="776,238,729,241,728,236,775,233"/>
-<area shape="poly" id="edge21_Node000015_Node000003" title=" " alt="" coords="1008,186,956,182,956,177,1009,181"/>
-<area shape="poly" id="edge22_Node000015_Node000015" title=" " alt="" coords="1156,160,1142,153,1116,150,1093,152,1079,157,1074,163,1077,170,1072,172,1069,162,1076,152,1092,147,1116,145,1144,148,1159,155"/>
-<area shape="rect" id="Node000017" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a615ad37308eaac397c39b3a0f3f8bdfe" title="Copy assignment operator." alt="" coords="783,395,971,435"/>
-<area shape="poly" id="edge24_Node000016_Node000017" title=" " alt="" coords="1028,378,953,398,951,393,1027,372"/>
-<area shape="rect" id="Node000018" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#ac71e4e9706f6ccc99e585aaee790c539" title="Move assignment operator." alt="" coords="783,459,971,499"/>
-<area shape="poly" id="edge25_Node000016_Node000018" title=" " alt="" coords="1079,382,1030,416,972,450,944,462,942,457,969,445,1027,412,1076,377"/>
-<area shape="rect" id="Node000019" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a0e3691418646c97e7e2b37af7f5e45c7" title="Copy constructor." alt="" coords="783,267,971,307"/>
-<area shape="poly" id="edge26_Node000016_Node000019" title=" " alt="" coords="1027,330,951,310,953,305,1028,325"/>
-<area shape="rect" id="Node000020" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#abb23c7a1ebc3c08ca0c2597fc7963bf9" title="Move constructor." alt="" coords="783,331,971,371"/>
-<area shape="poly" id="edge27_Node000016_Node000020" title=" " alt="" coords="1008,354,971,354,971,349,1008,349"/>
+<area shape="rect" id="Node000001" title="Current root directory of application, unless it has been changed." alt="" coords="1257,232,1441,260"/>
+<area shape="rect" id="Node000002" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a803b87252d75800508ee4fa4dff433b3" title="Open a file dialog." alt="" coords="1018,88,1206,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1317,221,1268,185,1208,147,1184,135,1184,130,1211,142,1271,181,1322,222"/>
+<area shape="rect" id="Node000013" href="$d0/d46/namespacegalaxy.html#ad827c35fec639f2519aca49899166c21" title=" " alt="" coords="1015,273,1209,301"/>
+<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="1248,263,1196,275,1195,270,1254,262"/>
+<area shape="rect" id="Node000015" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#ab7c4aaec31a37cf0863f43997240fcff" title="Select a folder using a dialog." alt="" coords="1018,181,1206,226"/>
+<area shape="poly" id="edge20_Node000001_Node000015" title=" " alt="" coords="1251,229,1207,223,1206,217,1256,229"/>
+<area shape="rect" id="Node000016" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#af06e0fedf54483f6613997477f799169" title="Constructor." alt="" coords="1018,349,1206,394"/>
+<area shape="poly" id="edge23_Node000001_Node000016" title=" " alt="" coords="1310,267,1157,351,1155,346,1305,268"/>
+<area shape="poly" id="edge14_Node000002_Node000002" title=" " alt="" coords="1149,72,1136,69,1112,66,1090,68,1076,73,1071,79,1072,88,1067,86,1066,77,1073,68,1089,63,1112,61,1138,63,1155,72"/>
+<area shape="rect" id="Node000003" href="$d3/ddf/classgalaxy_1_1Lua.html#a964e2d87885b9b1fd5021cea3cc080ab" title="Injects VFS support into Lua." alt="" coords="794,169,952,197"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1020,138,922,171,920,166,1025,136"/>
+<area shape="rect" id="Node000004" href="$d3/ddf/classgalaxy_1_1Lua.html#a455bec072291685272d4817e5a524b8e" title="Inject everything into Lua." alt="" coords="592,164,732,192"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="776,181,733,182,732,177,781,180"/>
+<area shape="rect" id="Node000012" href="$d3/ddf/classgalaxy_1_1Lua.html#aae9d4d7a78137a94b4b3b8643fc83b96" title="Not supposed to be created." alt="" coords="599,240,725,268"/>
+<area shape="poly" id="edge12_Node000003_Node000012" title=" " alt="" coords="813,203,707,242,705,237,818,201"/>
+<area shape="rect" id="Node000005" href="$dd/d33/classgalaxy_1_1App.html#ad8b70300193be65d0ba1e29da3f001c2" title="Setup scripting module." alt="" coords="403,126,544,171"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="574,165,545,162,544,157,580,164"/>
+<area shape="rect" id="Node000011" href="$d3/ddf/classgalaxy_1_1Lua.html#afe5ee0b484dc8aeb2cb29b260d1e5ab9" title="Default destructor." alt="" coords="405,195,542,222"/>
+<area shape="poly" id="edge11_Node000004_Node000011" title=" " alt="" coords="575,193,544,200,542,195,580,191"/>
+<area shape="rect" id="Node000006" href="$dd/d33/classgalaxy_1_1App.html#a28723cb033948f652d6d92e1c27b4150" title="Default constructor." alt="" coords="225,109,355,137"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="385,138,356,135,355,130,390,136"/>
+<area shape="rect" id="Node000009" href="$dd/d33/classgalaxy_1_1App.html#ac7ce8b15c36b2501c0915d4af7f45db5" title="Move assignment operator." alt="" coords="5,161,177,189"/>
+<area shape="poly" id="edge10_Node000005_Node000009" title=" " alt="" coords="386,156,178,172,176,167,389,152"/>
+<area shape="rect" id="Node000007" href="$dd/d33/classgalaxy_1_1App.html#af894f3796d6c5a590cb8d81520437d09" title="Move constructor." alt="" coords="26,5,156,33"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="257,100,220,74,175,48,147,36,145,31,178,43,223,70,262,99"/>
+<area shape="rect" id="Node000008" href="$dd/d33/classgalaxy_1_1App.html#a0acf206b4852757b870a4a18a2151134" title="Copy constructor." alt="" coords="26,57,156,85"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="217,106,148,88,146,83,221,103"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="217,144,149,163,145,158,221,140"/>
+<area shape="rect" id="Node000010" href="$dd/d33/classgalaxy_1_1App.html#a40d1ecf5c7bd715ef3f17e0c2ebb1f0b" title="Copy assignment operator." alt="" coords="5,109,177,137"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="207,125,178,125,176,121,211,122"/>
+<area shape="poly" id="edge13_Node000012_Node000012" title=" " alt="" coords="692,225,683,221,662,219,643,221,632,225,629,231,634,240,629,239,624,231,628,222,641,215,662,213,684,216,698,225"/>
+<area shape="poly" id="edge19_Node000013_Node000013" title=" " alt="" coords="1151,258,1139,254,1112,252,1087,254,1074,259,1070,264,1077,274,1071,272,1065,264,1070,255,1086,249,1112,247,1140,249,1156,258"/>
+<area shape="rect" id="Node000014" href="$d3/ddf/classgalaxy_1_1Lua.html#a6be6c0213bb0810c1785b71e4da75f01" title="Inject galaxy core services into Lua." alt="" coords="786,228,960,256"/>
+<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="1018,270,950,259,950,254,1023,270"/>
+<area shape="poly" id="edge17_Node000014_Node000004" title=" " alt="" coords="808,223,710,195,710,190,813,223"/>
+<area shape="poly" id="edge18_Node000014_Node000012" title=" " alt="" coords="768,248,726,253,725,248,773,247"/>
+<area shape="poly" id="edge21_Node000015_Node000003" title=" " alt="" coords="1001,194,953,192,953,187,1006,194"/>
+<area shape="poly" id="edge22_Node000015_Node000015" title=" " alt="" coords="1149,166,1136,162,1112,159,1090,161,1076,166,1071,172,1072,182,1067,179,1066,171,1073,162,1089,156,1112,154,1138,157,1155,166"/>
+<area shape="rect" id="Node000017" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a615ad37308eaac397c39b3a0f3f8bdfe" title="Copy assignment operator." alt="" coords="780,418,967,463"/>
+<area shape="poly" id="edge24_Node000016_Node000017" title=" " alt="" coords="1021,398,954,420,952,415,1016,399"/>
+<area shape="rect" id="Node000018" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#ac71e4e9706f6ccc99e585aaee790c539" title="Move assignment operator." alt="" coords="780,488,967,532"/>
+<area shape="poly" id="edge25_Node000016_Node000018" title=" " alt="" coords="1075,402,1025,442,968,478,943,489,941,484,966,473,1022,438,1070,404"/>
+<area shape="rect" id="Node000019" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a0e3691418646c97e7e2b37af7f5e45c7" title="Copy constructor." alt="" coords="780,280,967,324"/>
+<area shape="poly" id="edge26_Node000016_Node000019" title=" " alt="" coords="1015,344,953,327,953,322,1021,344"/>
+<area shape="rect" id="Node000020" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#abb23c7a1ebc3c08ca0c2597fc7963bf9" title="Move constructor." alt="" coords="780,349,967,394"/>
+<area shape="poly" id="edge27_Node000016_Node000020" title=" " alt="" coords="1001,371,968,374,967,369,1006,371"/>
 </map>

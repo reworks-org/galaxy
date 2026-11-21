@@ -1,9 +1,9 @@
 <map id="galaxy/src/galaxy/events/KeyPressed.hpp" name="galaxy/src/galaxy/events/KeyPressed.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="103,5,288,45"/>
-<area shape="rect" id="Node000002" href="$df/d7d/Event_8hpp.html" title=" " alt="" coords="5,93,188,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,48,124,87,121,82,170,43"/>
-<area shape="rect" id="Node000003" href="$dd/d25/Keys_8hpp.html" title=" " alt="" coords="212,93,379,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,43,271,82,268,87,218,48"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="217,167,374,192"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="298,119,298,153,293,153,293,119"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="103,5,287,50"/>
+<area shape="rect" id="Node000002" href="$df/d7d/Event_8hpp.html" title=" " alt="" coords="5,98,188,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,52,126,90,122,86,171,49"/>
+<area shape="rect" id="Node000003" href="$dd/d25/Keys_8hpp.html" title=" " alt="" coords="211,98,376,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="222,48,269,88,264,88,220,53"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="216,174,372,201"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="296,124,296,160,292,156,292,128"/>
 </map>

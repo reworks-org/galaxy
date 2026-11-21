@@ -1,10 +1,10 @@
 <map id="galaxy::Scene::Scene" name="galaxy::Scene::Scene">
-<area shape="rect" id="Node000001" title="Copy constructor." alt="" coords="5,43,164,68"/>
-<area shape="rect" id="Node000002" href="$df/dba/classgalaxy_1_1Scene.html#acc93e9019791a669c1213208c2e8ccb4" title="Name constructor." alt="" coords="212,43,371,68"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,53,198,53,198,58,164,58"/>
-<area shape="rect" id="Node000003" href="$d4/d7c/classgalaxy_1_1State.html#ab604acc5446c568a2373dacd67c42f92" title="Get state name." alt="" coords="419,5,571,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="361,40,411,31,412,36,362,45"/>
-<area shape="rect" id="Node000004" href="$d4/d7c/classgalaxy_1_1State.html#af140f04013e7abfc38b56a1e1fc0694c" title="Move constructor." alt="" coords="420,79,569,104"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="364,65,410,74,409,79,363,71"/>
-<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="461,80,454,70,458,60,472,54,495,52,523,56,534,65,531,69,521,61,495,57,473,59,462,64,459,70,466,77"/>
+<area shape="rect" id="Node000001" title="Copy constructor." alt="" coords="5,44,164,72"/>
+<area shape="rect" id="Node000002" href="$df/dba/classgalaxy_1_1Scene.html#acc93e9019791a669c1213208c2e8ccb4" title="Name constructor." alt="" coords="212,44,370,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,55,199,57,194,58,164,60"/>
+<area shape="rect" id="Node000003" href="$d4/d7c/classgalaxy_1_1State.html#ab604acc5446c568a2373dacd67c42f92" title="Get state name." alt="" coords="418,5,569,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="366,41,400,37,405,36,367,46"/>
+<area shape="rect" id="Node000004" href="$d4/d7c/classgalaxy_1_1State.html#af140f04013e7abfc38b56a1e1fc0694c" title="Move constructor." alt="" coords="420,81,568,109"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="370,70,407,79,401,79,369,75"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="459,80,453,72,458,63,471,57,494,55,518,57,532,66,527,66,516,62,494,60,473,62,461,67,458,72,463,82"/>
 </map>

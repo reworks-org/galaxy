@@ -1,5 +1,5 @@
 <map id="galaxy::WindowResized" name="galaxy::WindowResized">
-<area shape="rect" id="Node000001" title="New width and height of window being resized." alt="" coords="5,259,173,344"/>
-<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="37,5,142,211"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,224,92,259,87,259,87,224"/>
+<area shape="rect" id="Node000001" title="New width and height of window being resized." alt="" coords="5,282,170,377"/>
+<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="36,5,140,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,246,90,283,85,282,86,251"/>
 </map>

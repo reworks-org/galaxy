@@ -1,11 +1,11 @@
 <map id="galaxy/src/galaxy/events/KeyReleased.cpp" name="galaxy/src/galaxy/events/KeyReleased.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="103,5,288,45"/>
-<area shape="rect" id="Node000002" href="$d9/dab/KeyReleased_8hpp.html" title=" " alt="" coords="128,93,263,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,46,198,79,193,79,193,46"/>
-<area shape="rect" id="Node000003" href="$df/d7d/Event_8hpp.html" title=" " alt="" coords="5,167,188,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="181,121,125,161,122,156,178,117"/>
-<area shape="rect" id="Node000004" href="$dd/d25/Keys_8hpp.html" title=" " alt="" coords="212,167,379,192"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="213,117,269,156,266,161,210,121"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="217,240,374,265"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="298,192,298,226,293,226,293,192"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="103,5,287,50"/>
+<area shape="rect" id="Node000002" href="$d9/dab/KeyReleased_8hpp.html" title=" " alt="" coords="128,98,262,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,48,198,83,193,82,194,53"/>
+<area shape="rect" id="Node000003" href="$df/d7d/Event_8hpp.html" title=" " alt="" coords="5,174,188,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="176,128,128,166,124,162,180,124"/>
+<area shape="rect" id="Node000004" href="$dd/d25/Keys_8hpp.html" title=" " alt="" coords="211,174,376,201"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="213,124,267,164,262,165,212,129"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="216,249,372,277"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="296,200,296,235,292,232,292,204"/>
 </map>

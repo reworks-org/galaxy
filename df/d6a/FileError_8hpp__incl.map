@@ -1,7 +1,7 @@
 <map id="galaxy/src/galaxy/fs/FileError.hpp" name="galaxy/src/galaxy/fs/FileError.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="25,5,178,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,96,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,47,68,83,63,80,87,44"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="120,93,187,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="116,44,140,80,136,83,112,47"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="24,5,177,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,95,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,49,68,86,64,83,85,52"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="119,98,184,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="115,48,138,85,133,84,113,53"/>
 </map>

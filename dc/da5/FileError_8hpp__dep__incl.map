@@ -1,14 +1,14 @@
 <map id="galaxy/src/galaxy/fs/FileError.hpp" name="galaxy/src/galaxy/fs/FileError.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="216,5,369,45"/>
-<area shape="rect" id="Node000002" href="$d0/d29/FileError_8cpp.html" title=" " alt="" coords="39,93,192,133"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="243,54,155,96,153,91,240,49"/>
-<area shape="rect" id="Node000003" href="$da/dc2/FileUtils_8hpp.html" title=" " alt="" coords="216,93,369,133"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="295,59,295,93,290,93,290,59"/>
-<area shape="rect" id="Node000006" href="$d8/d7f/LuaFS_8cpp.html" title=" " alt="" coords="376,181,537,221"/>
-<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="335,51,383,91,420,138,448,180,443,182,416,141,379,95,331,55"/>
-<area shape="rect" id="Node000004" href="$de/da7/Config_8cpp.html" title=" " alt="" coords="5,181,175,221"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="237,141,135,184,133,179,235,136"/>
-<area shape="rect" id="Node000005" href="$d1/d23/FileUtils_8cpp.html" title=" " alt="" coords="199,181,352,221"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="289,147,282,182,277,181,284,146"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="342,137,422,179,420,184,340,142"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="213,5,366,50"/>
+<area shape="rect" id="Node000002" href="$d0/d29/FileError_8cpp.html" title=" " alt="" coords="37,98,190,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,59,157,100,154,95,236,56"/>
+<area shape="rect" id="Node000003" href="$da/dc2/FileUtils_8hpp.html" title=" " alt="" coords="213,98,366,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="291,63,292,99,287,97,288,68"/>
+<area shape="rect" id="Node000006" href="$d8/d7f/LuaFS_8cpp.html" title=" " alt="" coords="373,191,534,235"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="334,57,379,96,417,144,444,191,439,189,412,147,376,100,333,62"/>
+<area shape="rect" id="Node000004" href="$de/da7/Config_8cpp.html" title=" " alt="" coords="5,191,174,235"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="230,149,138,193,136,188,225,150"/>
+<area shape="rect" id="Node000005" href="$d1/d23/FileUtils_8cpp.html" title=" " alt="" coords="197,191,350,235"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="285,156,279,192,275,189,281,160"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="343,148,417,190,412,190,341,153"/>
 </map>

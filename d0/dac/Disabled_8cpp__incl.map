@@ -1,0 +1,15 @@
+<map id="galaxy/src/galaxy/flags/Disabled.cpp" name="galaxy/src/galaxy/flags/Disabled.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="192,5,364,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,151,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,53,125,94,123,89,227,49"/>
+<area shape="rect" id="Node000003" href="$d5/ddd/Pragma_8hpp.html" title=" " alt="" coords="174,98,382,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="279,48,280,83,276,81,277,53"/>
+<area shape="rect" id="Node000005" href="$d9/df4/Disabled_8hpp.html" title=" " alt="" coords="420,98,526,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="330,48,430,91,425,92,329,53"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="191,174,349,201"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="278,124,275,159,271,157,275,128"/>
+<area shape="rect" id="Node000006" href="$d0/d15/Serializable_8hpp.html" title=" " alt="" coords="374,174,585,201"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="475,124,479,159,474,157,472,128"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="392,249,567,277"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="481,200,481,235,477,232,477,204"/>
+</map>

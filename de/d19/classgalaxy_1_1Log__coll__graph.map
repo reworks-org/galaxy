@@ -1,18 +1,18 @@
 <map id="galaxy::Log" name="galaxy::Log">
-<area shape="rect" id="Node000001" title="Sink based logging system." alt="" coords="227,741,356,967"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="130,591,301,671"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,670,250,725,245,727,226,672"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="50,440,221,520"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="159,519,189,575,184,577,154,521"/>
-<area shape="rect" id="Node000004" href="$d2/d42/classgalaxy_1_1Sink.html" title="A source for log messages to be recorded to." alt="" coords="5,141,111,327"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="63,326,70,371,84,415,90,425,85,428,80,417,65,373,57,327"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="134,201,283,267"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="173,279,150,313,133,351,126,396,130,440,124,440,121,396,127,350,145,311,169,276"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="253,5,276,71"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="258,72,225,187,220,185,253,70"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="260,351,381,416"/>
-<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="278,58,294,94,308,158,317,223,323,334,318,334,312,224,303,159,289,95,274,60"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="315,430,298,497,270,568,254,592,249,589,265,565,293,495,310,429"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="325,598,409,663"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="359,664,338,727,333,725,354,663"/>
+<area shape="rect" id="Node000001" title="Sink based logging system." alt="" coords="221,802,349,1053"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="128,640,295,729"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,726,245,786,239,785,224,731"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="50,477,216,567"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="154,564,185,624,180,625,154,569"/>
+<area shape="rect" id="Node000004" href="$d2/d42/classgalaxy_1_1Sink.html" title="A source for log messages to be recorded to." alt="" coords="5,151,108,357"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="57,354,67,405,81,452,86,463,81,464,76,454,61,406,57,359"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="132,218,278,290"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="167,304,147,340,130,382,124,431,127,478,122,478,119,431,125,380,143,338,169,299"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="250,5,269,78"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="250,80,221,202,216,201,251,75"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="257,381,374,453"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="269,57,289,101,303,171,312,243,319,364,313,364,307,243,298,172,284,102,269,62"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="309,465,293,540,265,617,250,641,245,639,260,615,288,539,307,470"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="319,648,400,720"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="350,718,331,787,326,784,347,722"/>
 </map>

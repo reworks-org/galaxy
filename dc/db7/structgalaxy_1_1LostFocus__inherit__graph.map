@@ -1,5 +1,5 @@
 <map id="galaxy::LostFocus" name="galaxy::LostFocus">
-<area shape="rect" id="Node000001" title="POD tag to allow a function to accept a dispatched focus lost event." alt="" coords="5,259,135,324"/>
-<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="17,5,123,211"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,224,73,259,67,259,67,224"/>
+<area shape="rect" id="Node000001" title="POD tag to allow a function to accept a dispatched focus lost event." alt="" coords="5,282,131,354"/>
+<area shape="rect" id="Node000002" href="$df/d64/classgalaxy_1_1Event.html" title="Base type of all events." alt="" coords="16,5,120,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,246,71,283,66,282,67,251"/>
 </map>

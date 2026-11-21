@@ -1,19 +1,19 @@
 <map id="galaxy::Lua::inject_logging" name="galaxy::Lua::inject_logging">
-<area shape="rect" id="Node000001" title="Injects logging into Lua." alt="" coords="5,168,145,208"/>
-<area shape="rect" id="Node000002" href="$d2/dc7/namespacegalaxy_1_1log.html#a704e5c0683e808fbad47ffab52e466ea" title="Insert a message into the OpenGL debug stack." alt="" coords="198,29,342,69"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,166,138,127,192,86,212,74,214,78,195,90,142,131,99,170"/>
-<area shape="rect" id="Node000003" href="$d2/dc7/namespacegalaxy_1_1log.html#a79e8a6dd8a5cc2cf130cfde3e3f5b950" title="Convert a GL error code to a string." alt="" coords="395,128,564,168"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="107,166,147,145,193,129,240,122,289,120,381,127,381,132,289,125,241,127,194,135,149,150,110,170"/>
-<area shape="rect" id="Node000004" href="$d2/dc7/namespacegalaxy_1_1log.html#a6ace45b0939dfcd5a3a7a804f6a28fc9" title="Returns all GL errors on stack." alt="" coords="199,168,341,208"/>
-<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="145,185,185,185,185,191,145,191"/>
-<area shape="rect" id="Node000005" href="$d0/d46/namespacegalaxy.html#a2cf60407a5ec21327f632d6c1f712f92" title=" " alt="" coords="193,257,347,282"/>
-<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="125,206,227,249,225,254,123,211"/>
-<area shape="rect" id="Node000006" href="$d2/dc7/namespacegalaxy_1_1log.html#ab5128f3f602b3877607f258a52bc0ff4" title="Call a physfs function with error handling and logs a message for you." alt="" coords="198,331,342,371"/>
-<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="100,206,195,291,232,320,228,324,192,295,96,210"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="233,30,231,20,237,11,250,5,270,3,293,6,305,13,303,17,291,11,270,8,251,10,240,15,236,21,238,28"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="440,128,438,118,444,109,458,103,479,101,504,104,517,112,514,116,502,109,479,107,459,109,447,113,443,119,445,127"/>
-<area shape="poly" id="edge6_Node000004_Node000003" title=" " alt="" coords="340,172,380,164,381,169,341,177"/>
-<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="233,168,231,158,237,149,250,143,270,141,293,144,305,152,303,156,291,149,270,147,251,149,240,153,236,159,238,167"/>
-<area shape="poly" id="edge9_Node000005_Node000005" title=" " alt="" coords="238,258,231,248,235,238,248,232,270,230,297,234,308,242,305,247,295,238,270,235,249,237,238,242,236,248,242,255"/>
-<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="233,331,231,321,237,312,250,306,270,304,293,307,305,314,303,319,291,312,270,309,251,311,240,316,236,322,238,330"/>
+<area shape="rect" id="Node000001" title="Injects logging into Lua." alt="" coords="5,173,145,218"/>
+<area shape="rect" id="Node000002" href="$d2/dc7/namespacegalaxy_1_1log.html#a704e5c0683e808fbad47ffab52e466ea" title="Insert a message into the OpenGL debug stack." alt="" coords="197,29,340,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,171,140,132,191,91,211,80,207,84,194,95,143,136,101,175"/>
+<area shape="rect" id="Node000003" href="$d2/dc7/namespacegalaxy_1_1log.html#a79e8a6dd8a5cc2cf130cfde3e3f5b950" title="Convert a GL error code to a string." alt="" coords="393,132,561,177"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="109,171,148,150,192,134,239,127,287,125,380,133,375,135,287,130,239,132,193,140,150,155,113,175"/>
+<area shape="rect" id="Node000004" href="$d2/dc7/namespacegalaxy_1_1log.html#a6ace45b0939dfcd5a3a7a804f6a28fc9" title="Returns all GL errors on stack." alt="" coords="199,173,339,218"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="144,193,185,194,181,197,146,198"/>
+<area shape="rect" id="Node000005" href="$d0/d46/namespacegalaxy.html#a2cf60407a5ec21327f632d6c1f712f92" title=" " alt="" coords="193,266,345,294"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="129,216,223,258,218,260,128,221"/>
+<area shape="rect" id="Node000006" href="$d2/dc7/namespacegalaxy_1_1log.html#ab5128f3f602b3877607f258a52bc0ff4" title="Call a physfs function with error handling and logs a message for you." alt="" coords="197,341,340,386"/>
+<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="100,216,194,303,228,332,223,332,191,307,98,221"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="231,28,230,19,237,10,250,5,269,3,290,5,304,13,298,14,288,10,269,8,251,10,240,15,235,21,237,29"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="437,130,436,122,443,113,457,107,477,105,500,108,515,117,509,117,498,113,477,111,458,113,446,117,441,123,442,133"/>
+<area shape="poly" id="edge6_Node000004_Node000003" title=" " alt="" coords="338,179,380,173,376,175,340,184"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="231,172,230,163,237,154,250,149,269,147,290,149,304,157,298,158,288,154,269,152,251,154,240,159,235,165,237,174"/>
+<area shape="poly" id="edge9_Node000005_Node000005" title=" " alt="" coords="235,265,230,257,234,247,247,241,269,239,292,242,306,251,300,251,290,247,269,244,249,246,238,251,235,257,240,266"/>
+<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="232,339,230,331,237,322,250,317,269,315,290,317,304,326,298,325,288,322,269,320,251,322,240,327,235,333,236,342"/>
 </map>

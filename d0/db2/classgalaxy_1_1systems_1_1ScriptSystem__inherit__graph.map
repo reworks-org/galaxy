@@ -1,5 +1,5 @@
 <map id="galaxy::systems::ScriptSystem" name="galaxy::systems::ScriptSystem">
-<area shape="rect" id="Node000001" title="Update entities with a script component." alt="" coords="5,119,220,224"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="49,5,176,71"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,85,115,118,110,118,110,85"/>
+<area shape="rect" id="Node000001" title="Update entities with a script component." alt="" coords="5,126,216,243"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="49,5,172,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,90,113,126,108,125,110,95"/>
 </map>

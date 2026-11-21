@@ -1,10 +1,10 @@
 <map id="galaxy::App::run" name="galaxy::App::run">
-<area shape="rect" id="Node000001" title="Main game loop." alt="" coords="5,59,132,84"/>
-<area shape="rect" id="Node000002" href="$d2/d2f/namespacegalaxy_1_1time.html#a4773252d26c35ee971645b7b00c910ed" title="Get galaxy delta time." alt="" coords="207,29,331,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,59,193,50,194,56,132,65"/>
-<area shape="rect" id="Node000004" href="$df/d23/structgalaxy_1_1Settings.html#ac0e35c9daa9747a49e782737fb5db8b1" title="Enable the debug editor UI." alt="" coords="180,79,359,119"/>
-<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="132,77,167,82,166,88,132,83"/>
-<area shape="rect" id="Node000003" href="$d2/d2f/namespacegalaxy_1_1time.html#ab56d88ffe18246f10ff8c110d1c64a53" title="Set galaxy delta time." alt="" coords="407,29,531,55"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="332,39,393,39,393,45,332,45"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="436,31,429,21,433,11,446,5,469,3,496,6,507,15,504,19,494,11,469,8,448,10,437,15,434,20,440,28"/>
+<area shape="rect" id="Node000001" title="Main game loop." alt="" coords="5,60,132,88"/>
+<area shape="rect" id="Node000002" href="$d2/d2f/namespacegalaxy_1_1time.html#a4773252d26c35ee971645b7b00c910ed" title="Get galaxy delta time." alt="" coords="207,29,330,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,62,194,54,189,56,133,67"/>
+<area shape="rect" id="Node000004" href="$df/d23/structgalaxy_1_1Settings.html#ac0e35c9daa9747a49e782737fb5db8b1" title="Enable the debug editor UI." alt="" coords="180,81,357,126"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="132,80,167,87,162,88,132,86"/>
+<area shape="rect" id="Node000003" href="$d2/d2f/namespacegalaxy_1_1time.html#ab56d88ffe18246f10ff8c110d1c64a53" title="Set galaxy delta time." alt="" coords="405,29,528,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="330,41,392,43,387,44,331,46"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="432,28,427,20,431,11,445,5,467,3,490,5,504,14,499,14,489,10,467,8,446,10,435,15,432,20,437,30"/>
 </map>

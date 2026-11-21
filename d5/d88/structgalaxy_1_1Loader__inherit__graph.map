@@ -1,11 +1,11 @@
 <map id="galaxy::Loader&lt; Resource &gt;" name="galaxy::Loader&lt; Resource &gt;">
-<area shape="rect" id="Node000001" title="Loads resources for a resource cache." alt="" coords="247,5,446,71"/>
-<area shape="rect" id="Node000002" href="$db/dbf/structgalaxy_1_1Loader.html" title=" " alt="" coords="264,141,429,221"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="349,84,349,141,344,141,344,84"/>
-<area shape="rect" id="Node000003" href="$d7/d3e/structgalaxy_1_1resource_1_1MusicLoader.html" title="Loads resources for the music cache." alt="" coords="5,271,216,336"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="259,230,174,273,172,268,257,225"/>
-<area shape="rect" id="Node000004" href="$d2/d43/structgalaxy_1_1resource_1_1SoundLoader.html" title="Loads resources for the sound cache." alt="" coords="240,271,453,336"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="349,235,349,270,344,270,344,235"/>
-<area shape="rect" id="Node000005" href="$db/de5/structgalaxy_1_1resource_1_1VoiceLoader.html" title="Loads resources for the voice cache." alt="" coords="477,271,685,336"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="436,225,521,268,518,273,434,230"/>
+<area shape="rect" id="Node000001" title="Loads resources for a resource cache." alt="" coords="245,5,440,78"/>
+<area shape="rect" id="Node000002" href="$db/dbf/structgalaxy_1_1Loader.html" title=" " alt="" coords="262,151,423,240"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="344,90,345,152,340,150,341,95"/>
+<area shape="rect" id="Node000003" href="$d7/d3e/structgalaxy_1_1resource_1_1MusicLoader.html" title="Loads resources for the music cache." alt="" coords="5,289,213,362"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="253,246,174,292,171,287,248,248"/>
+<area shape="rect" id="Node000004" href="$d2/d43/structgalaxy_1_1resource_1_1SoundLoader.html" title="Loads resources for the sound cache." alt="" coords="238,289,447,362"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="344,253,345,291,340,288,341,257"/>
+<area shape="rect" id="Node000005" href="$db/de5/structgalaxy_1_1resource_1_1VoiceLoader.html" title="Loads resources for the voice cache." alt="" coords="471,289,676,362"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="434,245,513,290,508,289,433,250"/>
 </map>

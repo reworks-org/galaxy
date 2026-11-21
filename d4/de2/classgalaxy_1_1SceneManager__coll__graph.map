@@ -1,18 +1,18 @@
 <map id="galaxy::SceneManager" name="galaxy::SceneManager">
-<area shape="rect" id="Node000001" title="State machine for managing scenes." alt="" coords="182,1289,343,1575"/>
-<area shape="rect" id="Node000002" href="$da/d52/classgalaxy_1_1StateMachine.html" title=" " alt="" coords="13,899,168,1219"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,1230,199,1288,195,1290,168,1232"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,297,176,377"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,378,84,448,81,674,85,882,80,882,75,674,79,448,84,377"/>
-<area shape="rect" id="Node000006" href="$da/d52/classgalaxy_1_1StateMachine.html" title="A finite state machine." alt="" coords="168,448,323,828"/>
-<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="114,376,152,447,163,468,158,470,147,449,109,379"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="30,141,151,207"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="93,220,93,297,88,297,88,220"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="79,5,102,71"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="93,71,93,125,88,125,88,71"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="173,842,152,899,147,897,168,840"/>
-<area shape="rect" id="Node000007" href="$d6/d82/classgalaxy_1_1Serializable.html" title="Allows a class to be serialized." alt="" coords="192,956,333,1161"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="265,1175,265,1289,260,1289,260,1175"/>
-<area shape="rect" id="Node000008" href="$d9/d4c/classgalaxy_1_1EntityManager.html" title="Class for making creating and managing entities easier." alt="" coords="357,966,517,1151"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="397,1153,339,1276,334,1273,392,1150"/>
+<area shape="rect" id="Node000001" title="State machine for managing scenes." alt="" coords="178,1408,336,1726"/>
+<area shape="rect" id="Node000002" href="$da/d52/classgalaxy_1_1StateMachine.html" title=" " alt="" coords="13,978,164,1335"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,1346,195,1409,189,1409,167,1352"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,318,172,408"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="84,410,81,481,78,731,83,961,77,961,72,731,76,481,84,405"/>
+<area shape="rect" id="Node000006" href="$da/d52/classgalaxy_1_1StateMachine.html" title="A finite state machine." alt="" coords="165,481,316,905"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="110,405,148,480,161,507,156,508,144,482,111,410"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="30,151,148,223"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="89,235,91,318,86,318,89,241"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="79,5,98,78"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="89,75,91,134,86,134,89,80"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="166,922,150,979,144,978,167,917"/>
+<area shape="rect" id="Node000007" href="$d6/d82/classgalaxy_1_1Serializable.html" title="Allows a class to be serialized." alt="" coords="188,1042,326,1271"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="258,1283,259,1409,254,1408,255,1288"/>
+<area shape="rect" id="Node000008" href="$d9/d4c/classgalaxy_1_1EntityManager.html" title="Class for making creating and managing entities easier." alt="" coords="349,1054,506,1260"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="387,1257,331,1394,327,1391,383,1261"/>
 </map>

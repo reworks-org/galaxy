@@ -1,5 +1,5 @@
 <map id="galaxy::Rect::value_in_range" name="galaxy::Rect::value_in_range">
-<area shape="rect" id="Node000001" title="Private function to determine if value is in range. Inclusive. Credits: https://stackoverflow...." alt="" coords="220,5,367,45"/>
-<area shape="rect" id="Node000002" href="$d5/d58/classgalaxy_1_1Rect.html#a3c9861f8677060f4b6fba0cd20fe6595" title="Do the rectangles a and b overlap." alt="" coords="5,13,172,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,28,172,28,172,23,206,23"/>
+<area shape="rect" id="Node000001" title="Private function to determine if value is in range. Inclusive. Credits: https://stackoverflow...." alt="" coords="219,5,364,50"/>
+<area shape="rect" id="Node000002" href="$d5/d58/classgalaxy_1_1Rect.html#a3c9861f8677060f4b6fba0cd20fe6595" title="Do the rectangles a and b overlap." alt="" coords="5,14,171,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,28,171,30,171,25,206,27"/>
 </map>

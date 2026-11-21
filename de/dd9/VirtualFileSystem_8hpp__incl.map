@@ -1,17 +1,17 @@
 <map id="galaxy/src/galaxy/fs/VirtualFileSystem.hpp" name="galaxy/src/galaxy/fs/VirtualFileSystem.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="211,5,381,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,80,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="236,48,94,92,92,87,235,43"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="104,93,157,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="258,48,168,90,166,85,255,43"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="181,93,240,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="277,48,235,86,232,82,274,44"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="265,93,327,119"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="299,46,299,79,293,79,293,46"/>
-<area shape="rect" id="Node000006" href="$d5/d02/DialogButton_8hpp.html" title=" " alt="" coords="351,93,550,119"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="334,43,417,85,415,89,332,48"/>
-<area shape="rect" id="Node000007" href="$d3/d21/DialogIcons_8hpp.html" title=" " alt="" coords="574,93,765,119"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="381,42,602,88,601,93,380,47"/>
-<area shape="rect" id="Node000008" href="$df/da3/DialogType_8hpp.html" title=" " alt="" coords="789,93,976,119"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="381,35,784,89,783,94,380,41"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="210,5,379,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,80,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="228,53,96,96,94,91,227,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="104,98,157,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="254,50,171,93,169,88,248,51"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="181,98,240,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="275,49,236,89,234,85,270,51"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="263,98,326,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="296,48,297,84,292,81,293,52"/>
+<area shape="rect" id="Node000006" href="$d5/d02/DialogButton_8hpp.html" title=" " alt="" coords="350,98,548,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="336,48,414,90,408,90,335,53"/>
+<area shape="rect" id="Node000007" href="$d3/d21/DialogIcons_8hpp.html" title=" " alt="" coords="572,98,761,126"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="379,45,595,94,589,95,379,50"/>
+<area shape="rect" id="Node000008" href="$df/da3/DialogType_8hpp.html" title=" " alt="" coords="786,98,971,126"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="379,38,772,94,768,97,379,43"/>
 </map>

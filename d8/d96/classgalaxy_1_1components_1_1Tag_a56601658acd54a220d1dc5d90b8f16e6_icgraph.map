@@ -1,0 +1,11 @@
+<map id="galaxy::components::Tag::Tag" name="galaxy::components::Tag::Tag">
+<area shape="rect" id="Node000001" title="Constructor." alt="" coords="206,109,358,154"/>
+<area shape="rect" id="Node000002" href="$d8/d96/classgalaxy_1_1components_1_1Tag.html#aa1d81ac0f772c39e95ead01046ef0ac3" title="Copy assignment operator." alt="" coords="5,5,158,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,102,156,65,134,53,133,48,159,60,231,100"/>
+<area shape="rect" id="Node000003" href="$d8/d96/classgalaxy_1_1components_1_1Tag.html#a8840879d5689d0f522121676fc96a2a2" title="Move assignment operator." alt="" coords="5,75,158,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="188,117,158,113,157,108,193,115"/>
+<area shape="rect" id="Node000004" href="$d8/d96/classgalaxy_1_1components_1_1Tag.html#a15f42f74bdfee6526017f66a216c5b6b" title="Copy constructor." alt="" coords="5,144,158,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="188,149,159,156,157,151,193,146"/>
+<area shape="rect" id="Node000005" href="$d8/d96/classgalaxy_1_1components_1_1Tag.html#a11d3775345f0a1de9f135c12aa12923f" title="Move constructor." alt="" coords="5,213,158,258"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="231,161,159,203,135,215,133,210,156,199,226,163"/>
+</map>

@@ -1,7 +1,7 @@
 <map id="galaxy/src/galaxy/events/KeyInput.hpp" name="galaxy/src/galaxy/events/KeyInput.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="14,5,199,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,64,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,47,57,85,53,81,87,44"/>
-<area shape="rect" id="Node000003" href="$df/d7d/Event_8hpp.html" title=" " alt="" coords="89,93,271,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="126,44,162,81,158,85,122,47"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="14,5,199,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,64,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,49,58,88,54,84,85,52"/>
+<area shape="rect" id="Node000003" href="$df/d7d/Event_8hpp.html" title=" " alt="" coords="87,98,270,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="126,48,160,86,154,86,124,53"/>
 </map>

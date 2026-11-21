@@ -1,11 +1,11 @@
 <map id="galaxy::SystemManager" name="galaxy::SystemManager">
-<area shape="rect" id="Node000001" title="Manages the systems assigned to it." alt="" coords="47,573,217,919"/>
-<area shape="rect" id="Node000002" href="$d6/d82/classgalaxy_1_1Serializable.html" title="Allows a class to be serialized." alt="" coords="5,297,147,503"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,516,107,573,101,574,92,517"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="171,360,341,440"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="245,441,202,559,197,557,240,439"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="195,141,317,207"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="259,220,259,360,253,360,253,220"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="245,5,267,71"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="259,71,259,125,253,125,253,71"/>
+<area shape="rect" id="Node000001" title="Manages the systems assigned to it." alt="" coords="45,620,213,1005"/>
+<area shape="rect" id="Node000002" href="$d6/d82/classgalaxy_1_1Serializable.html" title="Allows a class to be serialized." alt="" coords="5,318,143,547"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,559,104,620,98,620,92,564"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="167,388,334,477"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="237,475,198,605,193,603,235,480"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="191,151,309,223"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="251,235,253,389,248,388,250,240"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="241,5,260,78"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="251,75,253,134,248,133,250,80"/>
 </map>

@@ -1,13 +1,13 @@
 <map id="galaxy/src/galaxy/input/Keyboard.hpp" name="galaxy/src/galaxy/input/Keyboard.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="177,5,351,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,64,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,48,78,93,77,88,208,43"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="88,93,251,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="243,48,196,86,193,82,239,43"/>
-<area shape="rect" id="Node000004" href="$dd/d25/Keys_8hpp.html" title=" " alt="" coords="275,93,442,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="289,43,335,82,332,86,285,48"/>
-<area shape="rect" id="Node000006" href="$d6/d16/WindowBindable_8hpp.html" title=" " alt="" coords="467,93,712,119"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="343,43,529,88,528,93,341,48"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="280,167,437,192"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="361,119,361,153,356,153,356,119"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="176,5,349,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,64,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,53,79,97,77,93,203,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="88,98,250,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="240,49,197,90,194,85,236,52"/>
+<area shape="rect" id="Node000004" href="$dd/d25/Keys_8hpp.html" title=" " alt="" coords="274,98,440,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="288,48,333,88,328,87,287,53"/>
+<area shape="rect" id="Node000006" href="$d6/d16/WindowBindable_8hpp.html" title=" " alt="" coords="464,98,709,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="349,48,522,93,517,95,348,53"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="279,174,435,201"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="359,124,359,160,355,156,355,128"/>
 </map>

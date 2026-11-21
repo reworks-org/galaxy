@@ -1,11 +1,11 @@
 <map id="galaxy/src/galaxy/platform/Laptop.hpp" name="galaxy/src/galaxy/platform/Laptop.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="69,5,267,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,72,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,48,71,88,68,84,135,43"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="97,93,239,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,46,171,79,165,79,165,46"/>
-<area shape="rect" id="Node000004" href="$d5/ddd/Pragma_8hpp.html" title=" " alt="" coords="264,93,472,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="217,43,327,86,325,91,215,48"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="289,167,447,192"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="371,119,371,153,365,153,365,119"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="68,5,264,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,71,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,53,73,91,70,87,133,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="95,98,237,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,48,168,83,164,81,165,53"/>
+<area shape="rect" id="Node000004" href="$d5/ddd/Pragma_8hpp.html" title=" " alt="" coords="261,98,468,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="219,48,322,91,316,93,218,53"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="286,174,444,201"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="367,124,367,160,363,156,363,128"/>
 </map>

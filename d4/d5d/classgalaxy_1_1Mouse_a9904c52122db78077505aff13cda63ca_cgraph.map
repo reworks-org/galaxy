@@ -1,9 +1,9 @@
 <map id="galaxy::Mouse::operator=" name="galaxy::Mouse::operator=">
-<area shape="rect" id="Node000001" title="Copy assignment operator." alt="" coords="5,42,196,67"/>
-<area shape="rect" id="Node000002" href="$d4/d5d/classgalaxy_1_1Mouse.html#a8e08c8529394667f2cce73a5b86bf25a" title="Destroy any existing cursor." alt="" coords="244,5,417,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,40,230,35,231,41,197,45"/>
-<area shape="rect" id="Node000003" href="$d4/d5d/classgalaxy_1_1Mouse.html#a4b6f82503b7e9f4c48ee259c6b50fc8a" title="Constructor." alt="" coords="247,70,414,95"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,64,234,68,234,74,196,69"/>
-<area shape="rect" id="Node000004" href="$d3/d81/classgalaxy_1_1WindowBindable.html#a6427593a425c67c511f43e470a93ad74" title="Constructor." alt="" coords="465,63,648,103"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="415,80,452,80,452,85,415,85"/>
+<area shape="rect" id="Node000001" title="Copy assignment operator." alt="" coords="5,44,195,72"/>
+<area shape="rect" id="Node000002" href="$d4/d5d/classgalaxy_1_1Mouse.html#a8e08c8529394667f2cce73a5b86bf25a" title="Destroy any existing cursor." alt="" coords="243,5,415,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,43,230,41,225,42,196,48"/>
+<area shape="rect" id="Node000003" href="$d4/d5d/classgalaxy_1_1Mouse.html#a4b6f82503b7e9f4c48ee259c6b50fc8a" title="Constructor." alt="" coords="246,74,412,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="195,68,233,75,227,75,195,73"/>
+<area shape="rect" id="Node000004" href="$d3/d81/classgalaxy_1_1WindowBindable.html#a6427593a425c67c511f43e470a93ad74" title="Constructor." alt="" coords="463,65,644,110"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="412,85,450,88,444,88,412,90"/>
 </map>

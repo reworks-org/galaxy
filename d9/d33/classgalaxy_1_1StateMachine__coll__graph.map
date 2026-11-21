@@ -1,9 +1,9 @@
 <map id="galaxy::StateMachine&lt; Stored &gt;" name="galaxy::StateMachine&lt; Stored &gt;">
-<area shape="rect" id="Node000001" title="A finite state machine." alt="" coords="13,448,168,828"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,297,176,377"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,378,93,431,88,431,88,378"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="30,141,151,207"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="93,220,93,297,88,297,88,220"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="79,5,102,71"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="93,71,93,125,88,125,88,71"/>
+<area shape="rect" id="Node000001" title="A finite state machine." alt="" coords="13,481,164,905"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,318,172,408"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,405,91,464,86,463,88,410"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="30,151,148,223"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,235,91,319,86,318,88,241"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="79,5,98,78"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="89,75,91,134,86,133,89,80"/>
 </map>

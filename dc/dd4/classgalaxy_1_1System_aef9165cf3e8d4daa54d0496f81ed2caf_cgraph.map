@@ -1,8 +1,8 @@
 <map id="galaxy::System::update" name="galaxy::System::update">
-<area shape="rect" id="Node000001" title="Abstract implementation for updating the system. Use the manager to retreive your components." alt="" coords="5,43,180,68"/>
-<area shape="rect" id="Node000002" href="$dc/dd4/classgalaxy_1_1System.html#a700a5ba829f56f56be77657b74897c64" title="Get identifier." alt="" coords="246,5,389,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,40,232,29,233,35,170,45"/>
-<area shape="rect" id="Node000003" href="$dc/dd4/classgalaxy_1_1System.html#a2fbff62853b0abfb3c1fe5d7b95b58f4" title="Move constructor." alt="" coords="228,79,407,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="173,65,224,74,224,79,172,71"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="281,80,273,70,277,60,292,54,317,52,349,56,361,65,358,69,347,61,317,57,293,59,281,64,278,70,285,77"/>
+<area shape="rect" id="Node000001" title="Abstract implementation for updating the system. Use the manager to retreive your components." alt="" coords="5,44,180,72"/>
+<area shape="rect" id="Node000002" href="$dc/dd4/classgalaxy_1_1System.html#a700a5ba829f56f56be77657b74897c64" title="Get identifier." alt="" coords="246,5,388,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,41,233,33,228,35,177,46"/>
+<area shape="rect" id="Node000003" href="$dc/dd4/classgalaxy_1_1System.html#a2fbff62853b0abfb3c1fe5d7b95b58f4" title="Move constructor." alt="" coords="228,81,406,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="180,70,218,78,212,78,179,75"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="278,80,272,72,277,63,292,57,317,55,343,57,359,66,354,66,342,62,317,60,293,62,281,67,277,72,283,82"/>
 </map>

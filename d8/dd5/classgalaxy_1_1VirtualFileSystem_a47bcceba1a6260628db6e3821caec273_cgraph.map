@@ -1,8 +1,8 @@
 <map id="galaxy::VirtualFileSystem::write_binary" name="galaxy::VirtualFileSystem::write_binary">
-<area shape="rect" id="Node000001" title="Writes a binary file to disk." alt="" coords="5,29,193,69"/>
-<area shape="rect" id="Node000002" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a697e7fdd95f1508f4cf7275885c05bd1" title="Raw data writing." alt="" coords="241,29,429,69"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,47,227,47,227,52,194,52"/>
-<area shape="rect" id="Node000003" href="$d2/dc7/namespacegalaxy_1_1log.html#ab5128f3f602b3877607f258a52bc0ff4" title="Call a physfs function with error handling and logs a message for you." alt="" coords="477,29,621,69"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="429,47,463,47,463,52,429,52"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="509,30,507,20,513,10,528,5,549,3,574,6,588,13,585,18,573,11,549,8,529,10,517,15,512,21,514,28"/>
+<area shape="rect" id="Node000001" title="Writes a binary file to disk." alt="" coords="5,29,193,74"/>
+<area shape="rect" id="Node000002" href="$d8/dd5/classgalaxy_1_1VirtualFileSystem.html#a697e7fdd95f1508f4cf7275885c05bd1" title="Raw data writing." alt="" coords="241,29,428,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,49,228,51,222,52,193,54"/>
+<area shape="rect" id="Node000003" href="$d2/dc7/namespacegalaxy_1_1log.html#ab5128f3f602b3877607f258a52bc0ff4" title="Call a physfs function with error handling and logs a message for you." alt="" coords="476,29,619,74"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="428,49,463,52,458,52,428,54"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="507,27,505,19,512,10,527,5,548,3,571,5,586,15,581,14,569,10,548,8,528,10,516,15,511,21,511,30"/>
 </map>

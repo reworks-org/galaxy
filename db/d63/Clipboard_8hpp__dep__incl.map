@@ -1,7 +1,7 @@
 <map id="galaxy/src/galaxy/input/Clipboard.hpp" name="galaxy/src/galaxy/input/Clipboard.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="101,5,276,45"/>
-<area shape="rect" id="Node000002" href="$df/d0a/Clipboard_8cpp.html" title=" " alt="" coords="5,93,180,133"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,57,116,95,112,91,155,53"/>
-<area shape="rect" id="Node000003" href="$d4/dd6/LuaInput_8cpp.html" title=" " alt="" coords="204,93,365,133"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="222,53,265,91,262,95,219,57"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="100,5,273,50"/>
+<area shape="rect" id="Node000002" href="$df/d0a/Clipboard_8cpp.html" title=" " alt="" coords="5,98,179,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,60,116,100,113,96,151,62"/>
+<area shape="rect" id="Node000003" href="$d4/dd6/LuaInput_8cpp.html" title=" " alt="" coords="202,98,363,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,58,263,98,257,98,219,63"/>
 </map>

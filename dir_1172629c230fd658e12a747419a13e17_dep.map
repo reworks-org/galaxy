@@ -1,13 +1,13 @@
 <map id="galaxy/src/galaxy/fs" name="galaxy/src/galaxy/fs">
-<area shape="rect" id="node1" href="dir_2fca6cf9c244716c7cc7db0f05b66bc2.html" title="core" alt="" coords="27,125,77,151"/>
-<area shape="rect" id="node2" href="dir_539763b671f38b158c533952648703b5.html" title="platform" alt="" coords="102,125,181,151"/>
-<area shape="rect" id="node3" href="dir_a724136a1f39cb6404ada524c6e6706e.html" title="logging" alt="" coords="205,125,275,151"/>
-<area shape="rect" id="node4" href="dir_1172629c230fd658e12a747419a13e17.html" title="fs" alt="" coords="122,52,161,77"/>
-<area shape="poly" id="edge1" href="dir_000005_000000.html" alt="" coords="129,79,79,119,76,114,125,75"/>
-<area shape="rect" id="edge1-headlabel" href="dir_000005_000000.html" title="1" alt="" coords="81,113,91,128"/>
-<area shape="poly" id="edge2" href="dir_000005_000015.html" alt="" coords="144,78,144,112,139,112,139,78"/>
-<area shape="rect" id="edge2-headlabel" href="dir_000005_000015.html" title="1" alt="" coords="145,100,154,114"/>
-<area shape="poly" id="edge3" href="dir_000005_000010.html" alt="" coords="159,75,214,115,211,119,156,80"/>
-<area shape="rect" id="edge3-headlabel" href="dir_000005_000010.html" title="4" alt="" coords="209,100,219,115"/>
-<area shape="rect" id="clust1" href="dir_719a66e699117833dd2aa990b86b1834.html" title="galaxy" alt="" coords="16,16,287,161"/>
+<area shape="rect" id="node1" href="dir_2fca6cf9c244716c7cc7db0f05b66bc2.html" title="core" alt="" coords="27,130,77,158"/>
+<area shape="rect" id="node2" href="dir_539763b671f38b158c533952648703b5.html" title="platform" alt="" coords="101,130,179,158"/>
+<area shape="rect" id="node3" href="dir_a724136a1f39cb6404ada524c6e6706e.html" title="logging" alt="" coords="203,130,272,158"/>
+<area shape="rect" id="node4" href="dir_1172629c230fd658e12a747419a13e17.html" title="fs" alt="" coords="121,54,159,82"/>
+<area shape="poly" id="edge1" href="dir_000007_000001.html" alt="" coords="126,81,81,122,77,118,122,84"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000007_000001.html" title="1" alt="" coords="83,116,91,133"/>
+<area shape="poly" id="edge2" href="dir_000007_000017.html" alt="" coords="142,80,142,115,138,113,138,85"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000007_000017.html" title="1" alt="" coords="144,103,152,120"/>
+<area shape="poly" id="edge3" href="dir_000007_000012.html" alt="" coords="158,80,211,120,206,121,157,85"/>
+<area shape="rect" id="edge3-headlabel" href="dir_000007_000012.html" title="4" alt="" coords="207,103,215,120"/>
+<area shape="rect" id="clust1" href="dir_719a66e699117833dd2aa990b86b1834.html" title="galaxy" alt="" coords="16,16,283,168"/>
 </map>

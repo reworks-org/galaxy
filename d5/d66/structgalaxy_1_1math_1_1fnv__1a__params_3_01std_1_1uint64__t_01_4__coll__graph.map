@@ -1,5 +1,5 @@
 <map id="galaxy::math::fnv_1a_params&lt; std::uint64_t &gt;" name="galaxy::math::fnv_1a_params&lt; std::uint64_t &gt;">
-<area shape="rect" id="Node000001" title="Fnv1a 64 bit specialization." alt="" coords="5,156,187,256"/>
-<area shape="rect" id="Node000002" href="$d3/da5/structgalaxy_1_1math_1_1fnv__1a__params.html" title="Base specialization for fnv1a params." alt="" coords="21,5,171,85"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,99,99,156,93,156,93,99"/>
+<area shape="rect" id="Node000001" title="Fnv1a 64 bit specialization." alt="" coords="5,168,183,279"/>
+<area shape="rect" id="Node000002" href="$d3/da5/structgalaxy_1_1math_1_1fnv__1a__params.html" title="Base specialization for fnv1a params." alt="" coords="20,5,168,95"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,107,97,169,92,168,93,112"/>
 </map>

@@ -1,6 +1,6 @@
 <map id="galaxy::get_loglevel_colour" name="galaxy::get_loglevel_colour">
-<area shape="rect" id="Node000001" title=" " alt="" coords="177,29,331,69"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="285,17,274,11,254,8,236,10,226,15,222,21,224,28,219,30,217,20,222,11,235,5,254,3,276,6,288,13"/>
-<area shape="rect" id="Node000002" href="$dd/dd3/classgalaxy_1_1Log.html#a912eca54b8810af68b6f7be9c8fef722" title="Log a message." alt="" coords="5,37,129,62"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="164,52,130,52,130,47,164,47"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="177,29,329,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="281,13,271,10,253,8,236,10,225,15,221,21,222,30,217,27,216,19,222,10,234,5,253,3,273,5,286,14"/>
+<area shape="rect" id="Node000002" href="$dd/dd3/classgalaxy_1_1Log.html#a912eca54b8810af68b6f7be9c8fef722" title="Log a message." alt="" coords="5,38,129,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="158,52,129,54,129,49,164,51"/>
 </map>

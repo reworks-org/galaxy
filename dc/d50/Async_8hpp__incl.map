@@ -1,7 +1,7 @@
 <map id="galaxy/src/galaxy/utils/Async.hpp" name="galaxy/src/galaxy/utils/Async.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,175,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="13,93,79,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,47,62,83,57,80,77,44"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="103,93,165,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="103,44,123,80,118,83,98,47"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,174,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="14,98,80,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,49,63,85,59,82,76,52"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="103,98,164,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="102,48,122,84,116,84,100,53"/>
 </map>

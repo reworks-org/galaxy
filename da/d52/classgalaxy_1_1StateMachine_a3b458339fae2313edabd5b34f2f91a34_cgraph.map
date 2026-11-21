@@ -1,6 +1,6 @@
 <map id="galaxy::StateMachine::remove" name="galaxy::StateMachine::remove">
-<area shape="rect" id="Node000001" title="Remove a specific state." alt="" coords="5,22,168,62"/>
-<area shape="rect" id="Node000002" href="$d1/d92/namespacegalaxy_1_1math.html#a71762d96d3da54f4838b91d092cb0fe9" title="Convert string to hash." alt="" coords="216,29,368,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,39,202,39,202,45,168,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="258,31,251,21,255,11,269,5,292,3,321,6,332,15,329,20,318,11,292,8,270,10,259,15,256,20,262,28"/>
+<area shape="rect" id="Node000001" title="Remove a specific state." alt="" coords="5,21,167,66"/>
+<area shape="rect" id="Node000002" href="$d1/d92/namespacegalaxy_1_1math.html#a71762d96d3da54f4838b91d092cb0fe9" title="Convert string to hash." alt="" coords="215,29,366,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,41,202,43,197,43,167,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="255,28,249,20,254,11,268,5,290,3,314,5,329,14,324,14,313,10,290,8,269,10,258,15,255,20,260,30"/>
 </map>

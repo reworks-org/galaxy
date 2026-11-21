@@ -1,5 +1,5 @@
 <map id="galaxy::ConsoleSink" name="galaxy::ConsoleSink">
-<area shape="rect" id="Node000001" title="Logs a message to the console." alt="" coords="5,239,151,344"/>
-<area shape="rect" id="Node000002" href="$d2/d42/classgalaxy_1_1Sink.html" title="A source for log messages to be recorded to." alt="" coords="25,5,131,191"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,204,81,239,75,239,75,204"/>
+<area shape="rect" id="Node000001" title="Logs a message to the console." alt="" coords="5,260,147,377"/>
+<area shape="rect" id="Node000002" href="$d2/d42/classgalaxy_1_1Sink.html" title="A source for log messages to be recorded to." alt="" coords="25,5,128,212"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,224,79,260,74,259,75,229"/>
 </map>

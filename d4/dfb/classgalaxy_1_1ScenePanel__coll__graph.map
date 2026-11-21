@@ -1,11 +1,11 @@
 <map id="galaxy::ScenePanel" name="galaxy::ScenePanel">
-<area shape="rect" id="Node000001" title="Panel for editing scenes in engine." alt="" coords="37,587,175,712"/>
-<area shape="rect" id="Node000002" href="$d8/d50/classgalaxy_1_1Panel.html" title="Shared data for an imgui panel." alt="" coords="5,271,111,496"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,509,97,586,92,587,78,510"/>
-<area shape="rect" id="Node000003" href="$d1/d07/classgalaxy_1_1Popup.html" title="Cleaner way of rendering an ImGui popup." alt="" coords="135,301,280,466"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="178,467,138,572,133,570,173,465"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="168,135,247,200"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="210,200,210,284,205,284,205,200"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="142,5,273,85"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="210,99,210,134,205,134,205,99"/>
+<area shape="rect" id="Node000001" title="Panel for editing scenes in engine." alt="" coords="36,636,171,775"/>
+<area shape="rect" id="Node000002" href="$d8/d50/classgalaxy_1_1Panel.html" title="Shared data for an imgui panel." alt="" coords="5,289,108,540"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,553,95,636,90,636,78,558"/>
+<area shape="rect" id="Node000003" href="$d1/d07/classgalaxy_1_1Popup.html" title="Cleaner way of rendering an ImGui popup." alt="" coords="132,323,275,507"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,504,135,621,130,618,170,508"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="166,144,241,216"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="204,214,206,306,201,305,203,219"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="140,5,267,95"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="204,107,206,145,201,144,203,112"/>
 </map>
