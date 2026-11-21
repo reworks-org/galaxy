@@ -11,6 +11,7 @@ namespace galaxy
 {
 	void Lua::inject() noexcept
 	{
+		Lua::inject_components();
 		Lua::inject_core();
 		Lua::inject_entity();
 		Lua::inject_entt();

@@ -33,6 +33,11 @@ namespace galaxy
 		Lua() = delete;
 
 		///
+		/// Injects galaxy components into Lua.
+		///
+		static void inject_components() noexcept;
+
+		///
 		/// Inject galaxy core services into Lua.
 		///
 		static void inject_core() noexcept;
